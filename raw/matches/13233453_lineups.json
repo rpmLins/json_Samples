@@ -1,0 +1,2578 @@
+{
+  "confirmed": true,
+  "home": {
+    "players": [
+      {
+        "player": {
+          "name": "Temirlan Anarbekov",
+          "firstName": "",
+          "lastName": "",
+          "slug": "temirlan-anarbekov",
+          "shortName": "T. Anarbekov",
+          "position": "G",
+          "jerseyNumber": "77",
+          "height": 189,
+          "userCount": 944,
+          "id": 1005884,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1066089600,
+          "proposedMarketValueRaw": {
+            "value": 210000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "تيميرلان أناربيكوف",
+              "hi": "तेमिरलान अनारबेकोव",
+              "bn": "তেমিরলান আনারবেকভ"
+            },
+            "shortNameTranslation": {
+              "ar": "ت. أناربيكوف",
+              "hi": "टी. अनारबेकोव",
+              "bn": "টি. আনারবেকভ"
+            }
+          }
+        },
+        "teamId": 5172,
+        "shirtNumber": 15,
+        "jerseyNumber": "15",
+        "position": "G",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 26,
+          "accuratePass": 17,
+          "totalLongBalls": 13,
+          "accurateLongBalls": 4,
+          "goalAssist": 0,
+          "aerialWon": 2,
+          "duelWon": 3,
+          "totalClearance": 1,
+          "wasFouled": 1,
+          "savedShotsFromInsideTheBox": 3,
+          "saves": 4,
+          "punches": 1,
+          "totalKeeperSweeper": 1,
+          "accurateKeeperSweeper": 1,
+          "minutesPlayed": 90,
+          "touches": 39,
+          "rating": 7.1,
+          "possessionLostCtrl": 10,
+          "ratingVersions": {
+            "original": 7.1,
+            "alternative": 7.1
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Alibek Kasym",
+          "firstName": "",
+          "lastName": "",
+          "slug": "alibek-kasym",
+          "shortName": "Alibek Kasym",
+          "position": "D",
+          "jerseyNumber": "6",
+          "height": 193,
+          "userCount": 117,
+          "id": 887312,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 896227200,
+          "proposedMarketValueRaw": {
+            "value": 875000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "عليبك قاسم",
+              "hi": "अलीबेक कासिम",
+              "bn": "আলীবেক কাসিম"
+            },
+            "shortNameTranslation": {
+              "ar": "ع. قاسم",
+              "hi": "अलीबेक कासिम",
+              "bn": "আলিবেক কাসিম"
+            }
+          }
+        },
+        "teamId": 5355,
+        "shirtNumber": 6,
+        "jerseyNumber": "6",
+        "position": "D",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 33,
+          "accuratePass": 25,
+          "totalLongBalls": 14,
+          "accurateLongBalls": 7,
+          "goalAssist": 0,
+          "aerialLost": 1,
+          "duelLost": 2,
+          "shotOffTarget": 1,
+          "totalClearance": 5,
+          "interceptionWon": 1,
+          "fouls": 1,
+          "minutesPlayed": 90,
+          "touches": 41,
+          "rating": 6.6,
+          "possessionLostCtrl": 9,
+          "ratingVersions": {
+            "original": 6.6,
+            "alternative": 6.6
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Sergey Maliy",
+          "firstName": "",
+          "lastName": "",
+          "slug": "sergey-maliy",
+          "shortName": "S. Maliy",
+          "position": "D",
+          "jerseyNumber": "25",
+          "height": 195,
+          "userCount": 69,
+          "id": 76522,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 644544000,
+          "proposedMarketValueRaw": {
+            "value": 260000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "سيرجي مالاي",
+              "hi": "सेर्गेई माली",
+              "bn": "সের্গেই ম্যালি"
+            },
+            "shortNameTranslation": {
+              "ar": "س. مالاي",
+              "hi": "एस. माली",
+              "bn": "এস. মালি"
+            }
+          }
+        },
+        "teamId": 5366,
+        "shirtNumber": 2,
+        "jerseyNumber": "2",
+        "position": "D",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 28,
+          "accuratePass": 23,
+          "totalLongBalls": 7,
+          "accurateLongBalls": 2,
+          "goalAssist": 0,
+          "aerialWon": 3,
+          "duelLost": 4,
+          "duelWon": 5,
+          "shotOffTarget": 2,
+          "totalClearance": 7,
+          "interceptionWon": 1,
+          "totalTackle": 1,
+          "wasFouled": 1,
+          "fouls": 4,
+          "minutesPlayed": 90,
+          "touches": 42,
+          "rating": 7,
+          "possessionLostCtrl": 7,
+          "ratingVersions": {
+            "original": 7,
+            "alternative": 7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Nuraly Alip",
+          "firstName": "",
+          "lastName": "",
+          "slug": "nuraly-alip",
+          "shortName": "N. Alip",
+          "position": "D",
+          "jerseyNumber": "28",
+          "height": 190,
+          "userCount": 1253,
+          "id": 887323,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 945820800,
+          "proposedMarketValueRaw": {
+            "value": 3100000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "نورالي أليب",
+              "hi": "नूराली अलीप",
+              "bn": "নুরালী আলিপ"
+            },
+            "shortNameTranslation": {
+              "ar": "ن. أليب",
+              "hi": "एन. अलीप",
+              "bn": "এন. আলিপ"
+            }
+          }
+        },
+        "teamId": 2321,
+        "shirtNumber": 3,
+        "jerseyNumber": "3",
+        "position": "D",
+        "substitute": false,
+        "captain": true,
+        "statistics": {
+          "totalPass": 27,
+          "accuratePass": 23,
+          "totalLongBalls": 4,
+          "accurateLongBalls": 2,
+          "goalAssist": 0,
+          "aerialLost": 2,
+          "aerialWon": 2,
+          "duelLost": 3,
+          "duelWon": 5,
+          "challengeLost": 1,
+          "totalClearance": 4,
+          "outfielderBlock": 3,
+          "totalTackle": 2,
+          "wasFouled": 1,
+          "minutesPlayed": 81,
+          "touches": 41,
+          "rating": 7.2,
+          "possessionLostCtrl": 5,
+          "keyPass": 1,
+          "ratingVersions": {
+            "original": 7.2,
+            "alternative": 7.2
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Bagdat Kairov",
+          "firstName": "",
+          "lastName": "",
+          "slug": "bagdat-kairov",
+          "shortName": "B. Kairov",
+          "position": "D",
+          "jerseyNumber": "5",
+          "height": 173,
+          "userCount": 73,
+          "id": 842481,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 735868800,
+          "proposedMarketValueRaw": {
+            "value": 285000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "بغداد كايروف",
+              "hi": "बगदाद कैरोव",
+              "bn": "বাগদাদ কাইরভ"
+            },
+            "shortNameTranslation": {
+              "ar": "ب. كايروف",
+              "hi": "बी. कैरोव",
+              "bn": "বি. কাইরোভ"
+            }
+          }
+        },
+        "teamId": 5355,
+        "shirtNumber": 5,
+        "jerseyNumber": "5",
+        "position": "M",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 31,
+          "accuratePass": 26,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "totalCross": 3,
+          "accurateCross": 1,
+          "duelLost": 2,
+          "duelWon": 3,
+          "challengeLost": 1,
+          "totalContest": 1,
+          "wonContest": 1,
+          "totalClearance": 2,
+          "outfielderBlock": 1,
+          "interceptionWon": 2,
+          "totalTackle": 2,
+          "fouls": 1,
+          "minutesPlayed": 90,
+          "touches": 49,
+          "rating": 7.2,
+          "possessionLostCtrl": 7,
+          "ratingVersions": {
+            "original": 7.2,
+            "alternative": 7.2
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Ramazan Orazov",
+          "firstName": "",
+          "lastName": "",
+          "slug": "ramazan-orazov",
+          "shortName": "R. Orazov",
+          "position": "M",
+          "jerseyNumber": "18",
+          "height": 170,
+          "userCount": 1041,
+          "id": 858225,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 886118400,
+          "proposedMarketValueRaw": {
+            "value": 340000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "رمضان أورازوف",
+              "hi": "रमज़ान ओराज़ोव",
+              "bn": "রমজান ওরাজভ"
+            },
+            "shortNameTranslation": {
+              "ar": "ر. أورازوف",
+              "hi": "आर. ओराज़ोव",
+              "bn": "আর. ওরাজভ"
+            }
+          }
+        },
+        "teamId": 464803,
+        "shirtNumber": 8,
+        "jerseyNumber": "8",
+        "position": "M",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 19,
+          "accuratePass": 15,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "totalCross": 1,
+          "aerialLost": 1,
+          "duelLost": 7,
+          "duelWon": 2,
+          "challengeLost": 1,
+          "dispossessed": 2,
+          "totalClearance": 1,
+          "totalTackle": 1,
+          "wasFouled": 1,
+          "fouls": 3,
+          "minutesPlayed": 86,
+          "touches": 27,
+          "rating": 6.6,
+          "possessionLostCtrl": 8,
+          "keyPass": 2,
+          "ratingVersions": {
+            "original": 6.6,
+            "alternative": 6.6
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Damir Kasabulat",
+          "slug": "damir-kasabulat",
+          "shortName": "D. Kasabulat",
+          "position": "D",
+          "jerseyNumber": "4",
+          "height": 181,
+          "userCount": 140,
+          "id": 1184364,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1030579200,
+          "proposedMarketValueRaw": {
+            "value": 465000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 5172,
+        "shirtNumber": 21,
+        "jerseyNumber": "21",
+        "position": "M",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 12,
+          "accuratePass": 6,
+          "totalLongBalls": 2,
+          "goalAssist": 0,
+          "duelWon": 2,
+          "totalClearance": 2,
+          "outfielderBlock": 1,
+          "interceptionWon": 2,
+          "totalTackle": 2,
+          "minutesPlayed": 90,
+          "touches": 22,
+          "rating": 6.8,
+          "possessionLostCtrl": 7,
+          "ratingVersions": {
+            "original": 6.8,
+            "alternative": 6.8
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Yan Vorogovskiy",
+          "slug": "yan-vorogovskiy",
+          "shortName": "Y. Vorogovskiy",
+          "position": "D",
+          "jerseyNumber": "6",
+          "height": 182,
+          "userCount": 144,
+          "id": 842969,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 839376000,
+          "proposedMarketValueRaw": {
+            "value": 465000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "يان فوروغوفسكي",
+              "hi": "जान वोरोगोव्स्की",
+              "bn": "জ্যান ভোরোগভস্কি"
+            },
+            "shortNameTranslation": {
+              "ar": "ي. فوروغوفسكي",
+              "hi": "वाए. वोरोगोव्स्की",
+              "bn": "ওয়াই. ভোরোগভস্কি"
+            }
+          }
+        },
+        "teamId": 36155,
+        "shirtNumber": 11,
+        "jerseyNumber": "11",
+        "position": "M",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 34,
+          "accuratePass": 26,
+          "totalLongBalls": 4,
+          "accurateLongBalls": 3,
+          "goalAssist": 0,
+          "totalCross": 2,
+          "accurateCross": 1,
+          "aerialWon": 1,
+          "duelLost": 1,
+          "duelWon": 3,
+          "shotOffTarget": 1,
+          "totalClearance": 2,
+          "outfielderBlock": 1,
+          "interceptionWon": 1,
+          "totalTackle": 2,
+          "fouls": 1,
+          "minutesPlayed": 90,
+          "touches": 53,
+          "rating": 7.2,
+          "possessionLostCtrl": 11,
+          "keyPass": 2,
+          "ratingVersions": {
+            "original": 7.2,
+            "alternative": 7.2
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Dastan Satpaev",
+          "firstName": "Dastan Satpayev",
+          "slug": "dastan-satpayev",
+          "shortName": "D. Satpayev",
+          "position": "F",
+          "jerseyNumber": "9",
+          "height": 173,
+          "userCount": 8953,
+          "id": 1584939,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1218499200,
+          "proposedMarketValueRaw": {
+            "value": 1700000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "دستان ساتباييف",
+              "hi": "दास्तान सत्पयेव",
+              "bn": "দাস্তান সাতপায়েভ"
+            },
+            "shortNameTranslation": {
+              "ar": "د. ساتباييف",
+              "hi": "डी. सत्पयेव",
+              "bn": "ডি. সাতপায়েভ"
+            }
+          }
+        },
+        "teamId": 5172,
+        "shirtNumber": 19,
+        "jerseyNumber": "19",
+        "position": "F",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 11,
+          "accuratePass": 9,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "totalCross": 1,
+          "aerialWon": 1,
+          "duelLost": 3,
+          "duelWon": 5,
+          "dispossessed": 2,
+          "totalContest": 1,
+          "totalTackle": 2,
+          "wasFouled": 2,
+          "minutesPlayed": 87,
+          "touches": 22,
+          "rating": 6.7,
+          "possessionLostCtrl": 6,
+          "ratingVersions": {
+            "original": 6.7,
+            "alternative": 6.7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Galymzhan Kenzhebek",
+          "firstName": "",
+          "lastName": "",
+          "slug": "galymzhan-kenzhebek",
+          "shortName": "G. Kenzhebek",
+          "position": "M",
+          "jerseyNumber": "19",
+          "height": 177,
+          "userCount": 326,
+          "id": 1005881,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1045008000,
+          "proposedMarketValueRaw": {
+            "value": 220000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 464803,
+        "shirtNumber": 17,
+        "jerseyNumber": "17",
+        "position": "F",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 14,
+          "accuratePass": 10,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "duelLost": 3,
+          "duelWon": 4,
+          "dispossessed": 1,
+          "totalContest": 3,
+          "wonContest": 2,
+          "shotOffTarget": 2,
+          "onTargetScoringAttempt": 2,
+          "blockedScoringAttempt": 1,
+          "hitWoodwork": 1,
+          "interceptionWon": 1,
+          "totalTackle": 2,
+          "errorLeadToAShot": 1,
+          "fouls": 1,
+          "minutesPlayed": 65,
+          "touches": 28,
+          "rating": 7,
+          "possessionLostCtrl": 8,
+          "ratingVersions": {
+            "original": 7,
+            "alternative": 7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Maksim Samorodov",
+          "slug": "maksim-samorodov",
+          "shortName": "M. Samorodov",
+          "position": "M",
+          "jerseyNumber": "20",
+          "height": 178,
+          "userCount": 1325,
+          "id": 1001695,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1025308800,
+          "proposedMarketValueRaw": {
+            "value": 2400000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "مكسيم سامورودوف",
+              "hi": "मक्सिम समोरोदोव",
+              "bn": "ম্যাক্সিম সামরোডভ"
+            },
+            "shortNameTranslation": {
+              "ar": "م. سامورودوف",
+              "hi": "एम. समोरोदोव",
+              "bn": "এম. সামোরোডভ"
+            }
+          }
+        },
+        "teamId": 5131,
+        "shirtNumber": 10,
+        "jerseyNumber": "10",
+        "position": "F",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 12,
+          "accuratePass": 7,
+          "totalLongBalls": 3,
+          "accurateLongBalls": 2,
+          "goalAssist": 0,
+          "totalCross": 4,
+          "accurateCross": 1,
+          "duelLost": 2,
+          "duelWon": 4,
+          "dispossessed": 2,
+          "totalContest": 1,
+          "wonContest": 1,
+          "onTargetScoringAttempt": 1,
+          "blockedScoringAttempt": 1,
+          "totalTackle": 1,
+          "wasFouled": 2,
+          "minutesPlayed": 86,
+          "touches": 29,
+          "rating": 7.1,
+          "possessionLostCtrl": 11,
+          "keyPass": 3,
+          "ratingVersions": {
+            "original": 7.1,
+            "alternative": 7.1
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Islam Chesnokov",
+          "firstName": "",
+          "lastName": "",
+          "slug": "islam-chesnokov",
+          "shortName": "I. Chesnokov",
+          "position": "M",
+          "jerseyNumber": "11",
+          "height": 183,
+          "userCount": 310,
+          "id": 1126327,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 943142400,
+          "proposedMarketValueRaw": {
+            "value": 830000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "إسلام تشيسنوكوف",
+              "hi": "इस्लाम चेस्नोकोव",
+              "bn": "ইসলাম চেসনোকোভ"
+            },
+            "shortNameTranslation": {
+              "ar": "إ. تشيسنوكوف",
+              "hi": "आई. चेस्नोकोव",
+              "bn": "আই. চেসনোকোভ"
+            }
+          }
+        },
+        "teamId": 5362,
+        "shirtNumber": 9,
+        "jerseyNumber": "9",
+        "position": "M",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 4,
+          "accuratePass": 3,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "totalCross": 1,
+          "accurateCross": 1,
+          "aerialWon": 1,
+          "duelLost": 2,
+          "duelWon": 5,
+          "totalContest": 2,
+          "wonContest": 1,
+          "shotOffTarget": 1,
+          "wasFouled": 3,
+          "fouls": 1,
+          "minutesPlayed": 25,
+          "touches": 15,
+          "rating": 7.1,
+          "possessionLostCtrl": 3,
+          "ratingVersions": {
+            "original": 7.1,
+            "alternative": 7.1
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Ular Zhaksybayev",
+          "firstName": "",
+          "lastName": "",
+          "slug": "ular-zhaksybayev",
+          "shortName": "U. Zhaksybayev",
+          "position": "D",
+          "jerseyNumber": "6",
+          "height": 173,
+          "userCount": 60,
+          "id": 889095,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 782611200,
+          "proposedMarketValueRaw": {
+            "value": 265000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 5366,
+        "shirtNumber": 4,
+        "jerseyNumber": "4",
+        "position": "D",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 5,
+          "accuratePass": 5,
+          "goalAssist": 0,
+          "aerialLost": 1,
+          "duelLost": 1,
+          "minutesPlayed": 9,
+          "touches": 5,
+          "rating": 6.5,
+          "ratingVersions": {
+            "original": 6.5,
+            "alternative": 6.5
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Serikzhan Muzhikov",
+          "slug": "serikzhan-muzhikov",
+          "shortName": "S. Muzhikov",
+          "position": "M",
+          "jerseyNumber": "8",
+          "height": 167,
+          "userCount": 54,
+          "id": 85701,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 614044800,
+          "proposedMarketValueRaw": {
+            "value": 110000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "سيريكجان موجيكوف",
+              "hi": "सेरिकज़ान मुज़िकोव",
+              "bn": "সেরিকজান মুঝিকভ"
+            },
+            "shortNameTranslation": {
+              "ar": "س. موجيكوف",
+              "hi": "एस. मुज़िकोव",
+              "bn": "এস. মুজিকভ"
+            }
+          }
+        },
+        "teamId": 5359,
+        "shirtNumber": 7,
+        "jerseyNumber": "7",
+        "position": "M",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 2,
+          "accuratePass": 2,
+          "goalAssist": 0,
+          "totalCross": 3,
+          "accurateCross": 2,
+          "duelLost": 2,
+          "challengeLost": 2,
+          "shotOffTarget": 1,
+          "hitWoodwork": 1,
+          "minutesPlayed": 10,
+          "touches": 6,
+          "rating": 7,
+          "possessionLostCtrl": 1,
+          "keyPass": 1,
+          "ratingVersions": {
+            "original": 7,
+            "alternative": 7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Dauren Zhumat",
+          "slug": "dauren-zhumat",
+          "shortName": "D. Zhumat",
+          "position": "M",
+          "jerseyNumber": "10",
+          "height": 172,
+          "userCount": 51,
+          "id": 1390423,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 920332800,
+          "proposedMarketValueRaw": {
+            "value": 320000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 5359,
+        "shirtNumber": 20,
+        "jerseyNumber": "20",
+        "position": "M",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 4,
+          "accuratePass": 4,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "totalCross": 2,
+          "accurateCross": 1,
+          "duelLost": 1,
+          "duelWon": 1,
+          "challengeLost": 1,
+          "wasFouled": 1,
+          "minutesPlayed": 10,
+          "touches": 9,
+          "rating": 6.8,
+          "possessionLostCtrl": 3,
+          "keyPass": 1,
+          "ratingVersions": {
+            "original": 6.8,
+            "alternative": 6.8
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Oralkhan Omirtayev",
+          "slug": "oralkhan-omirtayev",
+          "shortName": "O. Omirtayev",
+          "position": "F",
+          "jerseyNumber": "19",
+          "height": 187,
+          "userCount": 113,
+          "id": 906221,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 900547200,
+          "proposedMarketValueRaw": {
+            "value": 425000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "أورالخان أوميرتاييف",
+              "hi": "ओरलखान ओमिरतायेव",
+              "bn": "ওরালখান ওমিরতায়েভ"
+            },
+            "shortNameTranslation": {
+              "ar": "أ. أوميرتاييف",
+              "hi": "ओ. ओमिरतायेव",
+              "bn": "ও. ওমিরতায়েভ"
+            }
+          }
+        },
+        "teamId": 5355,
+        "shirtNumber": 23,
+        "jerseyNumber": "23",
+        "position": "F",
+        "substitute": true,
+        "statistics": {
+          "goalAssist": 0,
+          "aerialLost": 1,
+          "aerialWon": 2,
+          "duelLost": 1,
+          "duelWon": 2,
+          "shotOffTarget": 1,
+          "minutesPlayed": 9,
+          "touches": 3,
+          "rating": 6.7,
+          "ratingVersions": {
+            "original": 6.7,
+            "alternative": 6.7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Mukhamedjan Seisen",
+          "slug": "mukhamedjan-seisen",
+          "shortName": "M. Seisen",
+          "position": "G",
+          "jerseyNumber": "74",
+          "height": 190,
+          "userCount": 137,
+          "id": 928490,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 918950400,
+          "proposedMarketValueRaw": {
+            "value": 275000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "موكامدجان سييسن",
+              "hi": "मुखमेदजान सेइसन",
+              "bn": "মুখমেদজান সেইসেন"
+            },
+            "shortNameTranslation": {
+              "ar": "م. سييسن",
+              "hi": "एम. सेइसन",
+              "bn": "এম. সেইসেন"
+            }
+          }
+        },
+        "teamId": 36155,
+        "shirtNumber": 12,
+        "jerseyNumber": "12",
+        "position": "G",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Bekkhan Shayzada",
+          "slug": "bekkhan-shayzada",
+          "shortName": "B. Shayzada",
+          "position": "G",
+          "jerseyNumber": "1",
+          "height": 188,
+          "userCount": 105,
+          "id": 987793,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 888624000,
+          "proposedMarketValueRaw": {
+            "value": 470000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "بيخان شايزادا",
+              "hi": "बेक्खन शायज़ादा",
+              "bn": "বেকখান শায়েজাদা"
+            },
+            "shortNameTranslation": {
+              "ar": "ب. شايزادا",
+              "hi": "बी. शायज़ादा",
+              "bn": "বি. শায়েজাদা"
+            }
+          }
+        },
+        "teamId": 5366,
+        "shirtNumber": 1,
+        "jerseyNumber": "1",
+        "position": "G",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Dinmukhamed Karaman",
+          "slug": "dinmukhamed-karaman",
+          "shortName": "D. Karaman",
+          "position": "M",
+          "jerseyNumber": "8",
+          "height": 178,
+          "userCount": 46,
+          "id": 937547,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 961977600,
+          "proposedMarketValueRaw": {
+            "value": 245000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 5363,
+        "shirtNumber": 13,
+        "jerseyNumber": "13",
+        "position": "M",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Nauryzbek Zhagorov",
+          "firstName": "",
+          "lastName": "",
+          "slug": "nauryzbek-zhagorov",
+          "shortName": "N. Zhagorov",
+          "position": "M",
+          "jerseyNumber": "27",
+          "height": 172,
+          "userCount": 44,
+          "id": 888872,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 888710400,
+          "proposedMarketValueRaw": {
+            "value": 270000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 5362,
+        "shirtNumber": 14,
+        "jerseyNumber": "14",
+        "position": "M",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Sultanbek Astanov",
+          "slug": "astanov-sultanbek",
+          "shortName": "S. Astanov",
+          "position": "M",
+          "jerseyNumber": "22",
+          "height": 178,
+          "userCount": 87,
+          "id": 986069,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 922147200,
+          "proposedMarketValueRaw": {
+            "value": 370000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "سلطانبيك أستانوف",
+              "hi": "अस्तानोव, सुलतानबेक",
+              "bn": "আস্তানভ, সুলতানবেক"
+            },
+            "shortNameTranslation": {
+              "ar": "س. أستانوف",
+              "hi": "एस. अस्तानोव",
+              "bn": "এস. আস্তানভ"
+            }
+          }
+        },
+        "teamId": 5366,
+        "shirtNumber": 22,
+        "jerseyNumber": "22",
+        "position": "D",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Murojon Khalmatov",
+          "slug": "murojon-khalmatov",
+          "shortName": "M. Khalmatov",
+          "position": "M",
+          "jerseyNumber": "23",
+          "height": 179,
+          "userCount": 36,
+          "id": 1005879,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1058659200,
+          "proposedMarketValueRaw": {
+            "value": 310000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 5366,
+        "shirtNumber": 16,
+        "jerseyNumber": "16",
+        "position": "M",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Ivan Sviridov",
+          "firstName": "",
+          "lastName": "",
+          "slug": "sviridov-ivan",
+          "shortName": "I. Sviridov",
+          "position": "F",
+          "jerseyNumber": "11",
+          "height": 184,
+          "userCount": 34,
+          "id": 1091823,
+          "country": {
+            "alpha2": "KZ",
+            "alpha3": "KAZ",
+            "name": "Kazakhstan",
+            "slug": "kazakhstan"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1025222400,
+          "proposedMarketValueRaw": {
+            "value": 260000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "سفيريدوف، إيفان",
+              "hi": "स्विरिडोव, इवान",
+              "bn": "স্ভিরিডভ, ইভান"
+            },
+            "shortNameTranslation": {
+              "ar": "إ. سفيريدوف",
+              "hi": "आई.स्विरिडोव",
+              "bn": "আই. স্ভিরিডভ"
+            }
+          }
+        },
+        "teamId": 464803,
+        "shirtNumber": 18,
+        "jerseyNumber": "18",
+        "position": "F",
+        "substitute": true,
+        "statistics": {}
+      }
+    ],
+    "supportStaff": [],
+    "formation": "3-4-2-1",
+    "playerColor": {
+      "primary": "ffee00",
+      "number": "19425c",
+      "outline": "ffee00",
+      "fancyNumber": "222226"
+    },
+    "goalkeeperColor": {
+      "primary": "12a700",
+      "number": "000000",
+      "outline": "12a700",
+      "fancyNumber": "ffffff"
+    }
+  },
+  "away": {
+    "players": [
+      {
+        "player": {
+          "name": "Karl Darlow",
+          "slug": "karl-darlow",
+          "shortName": "K. Darlow",
+          "position": "G",
+          "jerseyNumber": "26",
+          "height": 185,
+          "userCount": 457,
+          "id": 123689,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 655344000,
+          "proposedMarketValueRaw": {
+            "value": 210000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "كارل دارلو",
+              "hi": "कार्ल डार्लो",
+              "bn": "কার্ল ডার্লো"
+            },
+            "shortNameTranslation": {
+              "ar": "ك. دارلو",
+              "hi": "के. डार्लो",
+              "bn": "কে. ডার্লো"
+            }
+          }
+        },
+        "teamId": 34,
+        "shirtNumber": 1,
+        "jerseyNumber": "1",
+        "position": "G",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 40,
+          "accuratePass": 31,
+          "totalLongBalls": 12,
+          "accurateLongBalls": 3,
+          "goalAssist": 0,
+          "savedShotsFromInsideTheBox": 1,
+          "saves": 3,
+          "totalKeeperSweeper": 1,
+          "accurateKeeperSweeper": 1,
+          "minutesPlayed": 90,
+          "touches": 45,
+          "rating": 7.3,
+          "possessionLostCtrl": 9,
+          "ratingVersions": {
+            "original": 7.3,
+            "alternative": 7.3
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Neco Williams",
+          "firstName": "",
+          "lastName": "",
+          "slug": "williams-neco",
+          "shortName": "N. Williams",
+          "position": "D",
+          "jerseyNumber": "3",
+          "height": 183,
+          "userCount": 3249,
+          "id": 927356,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 987120000,
+          "proposedMarketValueRaw": {
+            "value": 18300000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "ويليامز، نيكو",
+              "hi": "विलियम्स, नेको",
+              "bn": "উইলিয়ামস, নেকো"
+            },
+            "shortNameTranslation": {
+              "ar": "ن. ويليامز",
+              "hi": "एन. विलियम्स",
+              "bn": "এন. উইলিয়ামস"
+            }
+          }
+        },
+        "teamId": 14,
+        "shirtNumber": 3,
+        "jerseyNumber": "3",
+        "position": "D",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 48,
+          "accuratePass": 43,
+          "totalLongBalls": 3,
+          "goalAssist": 0,
+          "totalCross": 5,
+          "aerialLost": 2,
+          "duelLost": 8,
+          "duelWon": 5,
+          "challengeLost": 1,
+          "dispossessed": 2,
+          "totalContest": 3,
+          "wonContest": 2,
+          "shotOffTarget": 1,
+          "blockedScoringAttempt": 2,
+          "totalClearance": 3,
+          "interceptionWon": 1,
+          "totalTackle": 3,
+          "fouls": 2,
+          "minutesPlayed": 90,
+          "touches": 79,
+          "rating": 7,
+          "possessionLostCtrl": 15,
+          "ratingVersions": {
+            "original": 7,
+            "alternative": 7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Dylan Lawlor",
+          "slug": "dylan-lawlor",
+          "shortName": "D. Lawlor",
+          "position": "D",
+          "jerseyNumber": "48",
+          "height": 188,
+          "userCount": 74,
+          "id": 1424627,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1136073600,
+          "proposedMarketValueRaw": {
+            "value": 105000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 61,
+        "shirtNumber": 6,
+        "jerseyNumber": "6",
+        "position": "D",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 84,
+          "accuratePass": 82,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "aerialWon": 2,
+          "duelLost": 3,
+          "duelWon": 2,
+          "dispossessed": 1,
+          "totalContest": 1,
+          "totalClearance": 5,
+          "interceptionWon": 2,
+          "fouls": 1,
+          "minutesPlayed": 90,
+          "touches": 96,
+          "rating": 7.3,
+          "possessionLostCtrl": 4,
+          "keyPass": 1,
+          "ratingVersions": {
+            "original": 7.3,
+            "alternative": 7.3
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Chris Mepham",
+          "slug": "chris-mepham",
+          "shortName": "C. Mepham",
+          "position": "D",
+          "jerseyNumber": "2",
+          "height": 191,
+          "userCount": 429,
+          "id": 865740,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 878688000,
+          "proposedMarketValueRaw": {
+            "value": 5600000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "كريس ميفام",
+              "hi": "क्रिस मेफम",
+              "bn": "ক্রিস মেফাম"
+            },
+            "shortNameTranslation": {
+              "ar": "ك. ميفام",
+              "hi": "डी. बर्टौड",
+              "bn": "সি. মেফাম"
+            }
+          }
+        },
+        "teamId": 8,
+        "shirtNumber": 2,
+        "jerseyNumber": "2",
+        "position": "D",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 104,
+          "accuratePass": 100,
+          "totalLongBalls": 3,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "aerialLost": 1,
+          "duelLost": 2,
+          "duelWon": 1,
+          "onTargetScoringAttempt": 1,
+          "totalClearance": 4,
+          "outfielderBlock": 1,
+          "totalTackle": 1,
+          "fouls": 1,
+          "minutesPlayed": 86,
+          "touches": 112,
+          "rating": 7.3,
+          "possessionLostCtrl": 4,
+          "ratingVersions": {
+            "original": 7.3,
+            "alternative": 7.3
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Ben Davies",
+          "slug": "ben-davies",
+          "shortName": "B. Davies",
+          "position": "D",
+          "jerseyNumber": "33",
+          "height": 181,
+          "userCount": 2742,
+          "id": 94758,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 735609600,
+          "proposedMarketValueRaw": {
+            "value": 5500000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "بين ديفيز",
+              "hi": "बेन डेविस",
+              "bn": "বেন ডেভিস"
+            },
+            "shortNameTranslation": {
+              "ar": "ب. ديفيز",
+              "hi": "बी. डेविस",
+              "bn": "বি. ডেভিস"
+            }
+          }
+        },
+        "teamId": 33,
+        "shirtNumber": 4,
+        "jerseyNumber": "4",
+        "position": "D",
+        "substitute": false,
+        "captain": true,
+        "statistics": {
+          "totalPass": 76,
+          "accuratePass": 68,
+          "totalLongBalls": 4,
+          "accurateLongBalls": 3,
+          "goalAssist": 0,
+          "totalCross": 2,
+          "aerialLost": 1,
+          "aerialWon": 1,
+          "duelLost": 5,
+          "duelWon": 3,
+          "challengeLost": 1,
+          "totalContest": 1,
+          "shotOffTarget": 2,
+          "blockedScoringAttempt": 2,
+          "totalClearance": 3,
+          "interceptionWon": 1,
+          "totalTackle": 1,
+          "wasFouled": 1,
+          "fouls": 2,
+          "minutesPlayed": 90,
+          "touches": 100,
+          "rating": 7.3,
+          "possessionLostCtrl": 13,
+          "ratingVersions": {
+            "original": 7.3,
+            "alternative": 7.3
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Harry Wilson",
+          "slug": "harry-wilson",
+          "shortName": "H. Wilson",
+          "position": "M",
+          "jerseyNumber": "8",
+          "height": 173,
+          "userCount": 2557,
+          "id": 355528,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 858988800,
+          "proposedMarketValueRaw": {
+            "value": 16300000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "هاري ويلسون",
+              "hi": "हैरी विल्सन",
+              "bn": "হ্যারি উইলসন"
+            },
+            "shortNameTranslation": {
+              "ar": "ه. ويلسون",
+              "hi": "एच. विल्सन",
+              "bn": "এইচ. উইলসন"
+            }
+          }
+        },
+        "teamId": 43,
+        "shirtNumber": 8,
+        "jerseyNumber": "8",
+        "position": "M",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 45,
+          "accuratePass": 42,
+          "goalAssist": 0,
+          "totalCross": 4,
+          "accurateCross": 3,
+          "aerialLost": 1,
+          "duelLost": 3,
+          "duelWon": 3,
+          "totalContest": 1,
+          "onTargetScoringAttempt": 1,
+          "blockedScoringAttempt": 1,
+          "interceptionWon": 1,
+          "wasFouled": 3,
+          "fouls": 2,
+          "minutesPlayed": 90,
+          "touches": 59,
+          "rating": 7.8,
+          "possessionLostCtrl": 7,
+          "keyPass": 4,
+          "ratingVersions": {
+            "original": 7.8,
+            "alternative": 7.8
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Josh Sheehan",
+          "slug": "josh-sheehan",
+          "shortName": "J. Sheehan",
+          "position": "M",
+          "jerseyNumber": "8",
+          "height": 184,
+          "userCount": 124,
+          "id": 790525,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 796521600,
+          "proposedMarketValueRaw": {
+            "value": 465000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "جوش شيهان",
+              "hi": "जोश शीहान",
+              "bn": "জোশ শীহান"
+            },
+            "shortNameTranslation": {
+              "ar": "ج. شيهان",
+              "hi": "जे. शीहान",
+              "bn": "জে. শীহান"
+            }
+          }
+        },
+        "teamId": 5,
+        "shirtNumber": 22,
+        "jerseyNumber": "22",
+        "position": "M",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 57,
+          "accuratePass": 52,
+          "totalLongBalls": 5,
+          "accurateLongBalls": 3,
+          "goalAssist": 0,
+          "totalCross": 1,
+          "accurateCross": 1,
+          "aerialWon": 1,
+          "duelLost": 4,
+          "duelWon": 4,
+          "challengeLost": 2,
+          "dispossessed": 1,
+          "shotOffTarget": 2,
+          "totalClearance": 1,
+          "outfielderBlock": 1,
+          "totalTackle": 1,
+          "wasFouled": 2,
+          "fouls": 1,
+          "minutesPlayed": 90,
+          "touches": 67,
+          "rating": 7.2,
+          "possessionLostCtrl": 6,
+          "keyPass": 2,
+          "ratingVersions": {
+            "original": 7.2,
+            "alternative": 7.2
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Liam Cullen",
+          "slug": "cullen-liam",
+          "shortName": "L. Cullen",
+          "position": "F",
+          "jerseyNumber": "20",
+          "height": 178,
+          "userCount": 428,
+          "id": 1006994,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 924825600,
+          "proposedMarketValueRaw": {
+            "value": 2900000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "كولين، ليام",
+              "hi": "कुलेन, लियाम",
+              "bn": "কুলেন, লিয়াম"
+            },
+            "shortNameTranslation": {
+              "ar": "ل. كولين",
+              "hi": "एल. कुलेन",
+              "bn": "এল. কুলেন"
+            }
+          }
+        },
+        "teamId": 74,
+        "shirtNumber": 10,
+        "jerseyNumber": "10",
+        "position": "M",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 30,
+          "accuratePass": 25,
+          "totalLongBalls": 2,
+          "goalAssist": 0,
+          "duelLost": 1,
+          "duelWon": 2,
+          "totalContest": 1,
+          "onTargetScoringAttempt": 1,
+          "totalTackle": 1,
+          "wasFouled": 1,
+          "minutesPlayed": 77,
+          "touches": 38,
+          "rating": 7.1,
+          "possessionLostCtrl": 8,
+          "ratingVersions": {
+            "original": 7.1,
+            "alternative": 7.1
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Brennan Johnson",
+          "slug": "brennan-johnson",
+          "shortName": "B. Johnson",
+          "position": "F",
+          "jerseyNumber": "22",
+          "height": 186,
+          "userCount": 10202,
+          "sofascoreId": "brenjohnson_",
+          "id": 1085180,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 990576000,
+          "proposedMarketValueRaw": {
+            "value": 43000000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "برينان جونسون",
+              "hi": "ब्रेनन जॉनसन",
+              "bn": "ব্রেনান জনসন"
+            },
+            "shortNameTranslation": {
+              "ar": "ب. جونسون",
+              "hi": "बी. जॉनसन",
+              "bn": "বি. জনসন"
+            }
+          }
+        },
+        "teamId": 33,
+        "shirtNumber": 11,
+        "jerseyNumber": "11",
+        "position": "F",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 27,
+          "accuratePass": 24,
+          "totalLongBalls": 1,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "totalCross": 4,
+          "aerialLost": 1,
+          "duelLost": 2,
+          "duelWon": 2,
+          "challengeLost": 1,
+          "blockedScoringAttempt": 1,
+          "wasFouled": 2,
+          "minutesPlayed": 65,
+          "touches": 38,
+          "rating": 6.7,
+          "possessionLostCtrl": 8,
+          "ratingVersions": {
+            "original": 6.7,
+            "alternative": 6.7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Kieffer Moore",
+          "slug": "kieffer-moore",
+          "shortName": "K. Moore",
+          "position": "F",
+          "jerseyNumber": "19",
+          "height": 195,
+          "userCount": 1300,
+          "id": 298366,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 713232000,
+          "proposedMarketValueRaw": {
+            "value": 930000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "كيفر مور",
+              "hi": "किफ़र मूर",
+              "bn": "কিফার মুর"
+            },
+            "shortNameTranslation": {
+              "ar": "ك. مور",
+              "hi": "के. मूर",
+              "bn": "কে. মুর"
+            }
+          }
+        },
+        "teamId": 64,
+        "shirtNumber": 13,
+        "jerseyNumber": "13",
+        "position": "F",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 9,
+          "accuratePass": 5,
+          "goalAssist": 0,
+          "aerialLost": 1,
+          "aerialWon": 1,
+          "duelLost": 2,
+          "duelWon": 2,
+          "dispossessed": 1,
+          "onTargetScoringAttempt": 1,
+          "goals": 1,
+          "errorLeadToAShot": 1,
+          "wasFouled": 1,
+          "minutesPlayed": 65,
+          "touches": 13,
+          "rating": 7,
+          "possessionLostCtrl": 5,
+          "ratingVersions": {
+            "original": 7,
+            "alternative": 7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Sorba Thomas",
+          "firstName": "",
+          "lastName": "",
+          "slug": "sorba-thomas",
+          "shortName": "S. Thomas",
+          "position": "M",
+          "jerseyNumber": "7",
+          "height": 185,
+          "userCount": 474,
+          "id": 911039,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 917222400,
+          "proposedMarketValueRaw": {
+            "value": 3600000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "سوربا توماس",
+              "hi": "सोरबा थॉमस",
+              "bn": "সোর্বা থমাস"
+            },
+            "shortNameTranslation": {
+              "ar": "س. توماس",
+              "hi": "एस. थॉमस",
+              "bn": "এস. থমাস"
+            }
+          }
+        },
+        "teamId": 29,
+        "shirtNumber": 19,
+        "jerseyNumber": "19",
+        "position": "F",
+        "substitute": false,
+        "statistics": {
+          "totalPass": 32,
+          "accuratePass": 25,
+          "totalLongBalls": 2,
+          "accurateLongBalls": 1,
+          "goalAssist": 0,
+          "totalCross": 6,
+          "accurateCross": 1,
+          "duelLost": 3,
+          "duelWon": 4,
+          "totalContest": 3,
+          "wonContest": 1,
+          "totalTackle": 2,
+          "wasFouled": 1,
+          "fouls": 1,
+          "minutesPlayed": 77,
+          "touches": 52,
+          "rating": 6.9,
+          "possessionLostCtrl": 17,
+          "keyPass": 2,
+          "ratingVersions": {
+            "original": 6.9,
+            "alternative": 6.9
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Daniel James",
+          "slug": "daniel-james",
+          "shortName": "D. James",
+          "position": "M",
+          "jerseyNumber": "7",
+          "height": 172,
+          "userCount": 4262,
+          "sofascoreId": "Daniel_James97",
+          "id": 828639,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 879120000,
+          "proposedMarketValueRaw": {
+            "value": 19100000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "دانييل جيمس",
+              "hi": "डेनियल जेम्स",
+              "bn": "ড্যানিয়েল জেমস"
+            },
+            "shortNameTranslation": {
+              "ar": "د. جيمس",
+              "hi": "डी. जेम्स",
+              "bn": "ডি. জেমস"
+            }
+          }
+        },
+        "teamId": 34,
+        "shirtNumber": 20,
+        "jerseyNumber": "20",
+        "position": "M",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 9,
+          "accuratePass": 8,
+          "goalAssist": 0,
+          "totalCross": 1,
+          "aerialLost": 1,
+          "duelLost": 2,
+          "duelWon": 2,
+          "dispossessed": 1,
+          "totalContest": 1,
+          "wonContest": 1,
+          "totalTackle": 1,
+          "minutesPlayed": 25,
+          "touches": 14,
+          "rating": 6.5,
+          "possessionLostCtrl": 4,
+          "ratingVersions": {
+            "original": 6.5,
+            "alternative": 6.5
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Mark Harris",
+          "firstName": "Mark Harris",
+          "lastName": "",
+          "slug": "mark-harris",
+          "shortName": "M. Harris",
+          "position": "F",
+          "jerseyNumber": "9",
+          "height": 182,
+          "userCount": 285,
+          "id": 1064263,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 914889600,
+          "proposedMarketValueRaw": {
+            "value": 840000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "مارك هاريس",
+              "hi": "मार्क हैरिस",
+              "bn": "মার্ক হ্যারিস"
+            },
+            "shortNameTranslation": {
+              "ar": "م. هاريس",
+              "hi": "एम. हैरिस",
+              "bn": "এম. হ্যারিস"
+            }
+          }
+        },
+        "teamId": 95,
+        "shirtNumber": 18,
+        "jerseyNumber": "18",
+        "position": "F",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 4,
+          "accuratePass": 4,
+          "goalAssist": 0,
+          "aerialLost": 1,
+          "duelLost": 2,
+          "fouls": 1,
+          "minutesPlayed": 25,
+          "touches": 6,
+          "rating": 6.7,
+          "possessionLostCtrl": 1,
+          "keyPass": 2,
+          "ratingVersions": {
+            "original": 6.7,
+            "alternative": 6.7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "David Brooks",
+          "slug": "david-brooks",
+          "shortName": "D. Brooks",
+          "position": "M",
+          "jerseyNumber": "7",
+          "height": 173,
+          "userCount": 1193,
+          "id": 855731,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 868320000,
+          "proposedMarketValueRaw": {
+            "value": 9200000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "دافيد بروكس",
+              "hi": "डेविड ब्रूक्स",
+              "bn": "ডেভিড ব্রুকস"
+            },
+            "shortNameTranslation": {
+              "ar": "د. بروكس",
+              "hi": "डी. ब्रूक्स",
+              "bn": "ডি. ব্রুকস"
+            }
+          }
+        },
+        "teamId": 60,
+        "shirtNumber": 7,
+        "jerseyNumber": "7",
+        "position": "M",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 3,
+          "accuratePass": 1,
+          "goalAssist": 0,
+          "aerialWon": 1,
+          "duelLost": 2,
+          "duelWon": 4,
+          "dispossessed": 2,
+          "totalContest": 2,
+          "wonContest": 2,
+          "wasFouled": 1,
+          "minutesPlayed": 13,
+          "touches": 9,
+          "rating": 6.7,
+          "possessionLostCtrl": 5,
+          "ratingVersions": {
+            "original": 6.7,
+            "alternative": 6.7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Jordan James",
+          "firstName": "",
+          "lastName": "",
+          "slug": "jordan-james",
+          "shortName": "J. James",
+          "position": "M",
+          "jerseyNumber": "6",
+          "height": 190,
+          "userCount": 673,
+          "id": 1136409,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1083024000,
+          "proposedMarketValueRaw": {
+            "value": 7300000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "جوردان جيمس",
+              "hi": "जॉर्डन जेम्स",
+              "bn": "জর্ডান জেমস"
+            },
+            "shortNameTranslation": {
+              "ar": "ج. جيمس",
+              "hi": "जे. जेम्स",
+              "bn": "জে. জেমস"
+            }
+          }
+        },
+        "teamId": 31,
+        "shirtNumber": 17,
+        "jerseyNumber": "17",
+        "position": "M",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 6,
+          "accuratePass": 5,
+          "goalAssist": 0,
+          "aerialLost": 1,
+          "duelLost": 2,
+          "onTargetScoringAttempt": 1,
+          "fouls": 1,
+          "minutesPlayed": 13,
+          "touches": 8,
+          "rating": 6.7,
+          "possessionLostCtrl": 2,
+          "ratingVersions": {
+            "original": 6.7,
+            "alternative": 6.7
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Ben Cabango",
+          "slug": "ben-cabango",
+          "shortName": "B. Cabango",
+          "position": "D",
+          "jerseyNumber": "5",
+          "height": 188,
+          "userCount": 227,
+          "id": 939563,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 959644800,
+          "proposedMarketValueRaw": {
+            "value": 9300000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "بن كابانجو",
+              "hi": "बेन कैबांगो",
+              "bn": "বেন কাবাঙ্গো"
+            },
+            "shortNameTranslation": {
+              "ar": "ب. كابانجو",
+              "hi": "बी. कैबांगो",
+              "bn": "বি. কাবাঙ্গো"
+            }
+          }
+        },
+        "teamId": 74,
+        "shirtNumber": 5,
+        "jerseyNumber": "5",
+        "position": "D",
+        "substitute": true,
+        "statistics": {
+          "totalPass": 1,
+          "accuratePass": 1,
+          "goalAssist": 0,
+          "aerialLost": 2,
+          "duelLost": 3,
+          "fouls": 1,
+          "minutesPlayed": 10,
+          "touches": 1,
+          "rating": 6.4,
+          "ratingVersions": {
+            "original": 6.4,
+            "alternative": 6.4
+          }
+        }
+      },
+      {
+        "player": {
+          "name": "Adam Davies",
+          "slug": "adam-davies",
+          "shortName": "A. Davies",
+          "position": "G",
+          "jerseyNumber": "17",
+          "height": 185,
+          "userCount": 113,
+          "id": 288997,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 711331200,
+          "proposedMarketValueRaw": {
+            "value": 340000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "آدم ديفيز",
+              "hi": "एडम डेविस",
+              "bn": "অ্যাডাম ডেভিস"
+            },
+            "shortNameTranslation": {
+              "ar": "آ. ديفيز",
+              "hi": "ए. डेविस",
+              "bn": "এ. ডেভিস"
+            }
+          }
+        },
+        "teamId": 15,
+        "shirtNumber": 21,
+        "jerseyNumber": "21",
+        "position": "G",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Tom King",
+          "slug": "tom-king",
+          "shortName": "T. King",
+          "position": "G",
+          "jerseyNumber": "31",
+          "height": 186,
+          "userCount": 278,
+          "id": 603922,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 794707200,
+          "proposedMarketValueRaw": {
+            "value": 190000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "توم كينغ",
+              "hi": "टॉम किंग",
+              "bn": "টম কিং"
+            },
+            "shortNameTranslation": {
+              "ar": "ت. كينغ",
+              "hi": "टी. किंग",
+              "bn": "টি. কিং"
+            }
+          }
+        },
+        "teamId": 48,
+        "shirtNumber": 12,
+        "jerseyNumber": "12",
+        "position": "G",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Ronan Kpakio",
+          "slug": "ronan-kpakio",
+          "shortName": "R. Kpakio",
+          "position": "D",
+          "jerseyNumber": "44",
+          "height": 178,
+          "userCount": 110,
+          "id": 1424648,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1180051200,
+          "proposedMarketValueRaw": {
+            "value": 105000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 61,
+        "shirtNumber": 15,
+        "jerseyNumber": "15",
+        "position": "D",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Rhys Norrington-Davies",
+          "slug": "rhys-norrington-davies",
+          "shortName": "R. Norrington-Davies",
+          "position": "D",
+          "jerseyNumber": "18",
+          "height": 181,
+          "userCount": 113,
+          "id": 911708,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 924739200,
+          "proposedMarketValueRaw": {
+            "value": 2100000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "رايس نورينغتون-دافيز",
+              "hi": "राइज़ नोरिंग्टन-डेविस",
+              "bn": "রিস নরিংটন-ডেভিস"
+            },
+            "shortNameTranslation": {
+              "ar": "ر. نورينغتون-دافيز",
+              "hi": "आर. नोरिंग्टन-डेविस",
+              "bn": "আর. নরিংটন-ডেভিস"
+            }
+          }
+        },
+        "teamId": 1,
+        "shirtNumber": 14,
+        "jerseyNumber": "14",
+        "position": "D",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Lewis Koumas",
+          "slug": "lewis-koumas",
+          "shortName": "L. Koumas",
+          "position": "M",
+          "jerseyNumber": "30",
+          "height": 181,
+          "userCount": 1771,
+          "id": 1403111,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1132358400,
+          "proposedMarketValueRaw": {
+            "value": 1900000,
+            "currency": "EUR"
+          },
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "لويس كوماس",
+              "hi": "लुईस कौमास",
+              "bn": "লুইস কৌমাস"
+            },
+            "shortNameTranslation": {
+              "ar": "ل. كوماس",
+              "hi": "एल. कौमास",
+              "bn": "এল. কৌমাস"
+            }
+          }
+        },
+        "teamId": 9,
+        "shirtNumber": 9,
+        "jerseyNumber": "9",
+        "position": "F",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Charlie Crew",
+          "firstName": "Charlie Crew",
+          "lastName": "",
+          "slug": "charlie-crew",
+          "shortName": "C. Crew",
+          "position": "M",
+          "jerseyNumber": "18",
+          "height": 180,
+          "userCount": 218,
+          "id": 1158066,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1150329600,
+          "proposedMarketValueRaw": {
+            "value": 140000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 84,
+        "shirtNumber": 16,
+        "jerseyNumber": "16",
+        "position": "M",
+        "substitute": true,
+        "statistics": {}
+      },
+      {
+        "player": {
+          "name": "Joel Colwill",
+          "firstName": "Joel",
+          "lastName": "Colwill",
+          "slug": "colwill-joel",
+          "shortName": "J. Colwill",
+          "position": "M",
+          "jerseyNumber": "27",
+          "height": 178,
+          "userCount": 97,
+          "id": 1388529,
+          "country": {
+            "alpha2": "WA",
+            "alpha3": "WAL",
+            "name": "Wales",
+            "slug": "wales"
+          },
+          "marketValueCurrency": "EUR",
+          "dateOfBirthTimestamp": 1098835200,
+          "proposedMarketValueRaw": {
+            "value": 170000,
+            "currency": "EUR"
+          }
+        },
+        "teamId": 61,
+        "shirtNumber": 23,
+        "jerseyNumber": "23",
+        "position": "M",
+        "substitute": true,
+        "statistics": {}
+      }
+    ],
+    "supportStaff": [],
+    "formation": "4-3-3",
+    "playerColor": {
+      "primary": "f61004",
+      "number": "ffffff",
+      "outline": "f61004",
+      "fancyNumber": "ffffff"
+    },
+    "goalkeeperColor": {
+      "primary": "07a066",
+      "number": "ffffff",
+      "outline": "07a066",
+      "fancyNumber": "ffffff"
+    }
+  },
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T22:06:16.578463",
+    "endpoint_type": "match",
+    "file_path": "raw\\matches\\13233453_lineups.json",
+    "scraper_version": "ultimate_browser_automation_v1",
+    "method": "browser_automation_body_text",
+    "data_size_bytes": 42947,
+    "session_id": 1759194376
+  }
+}

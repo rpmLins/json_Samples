@@ -1,0 +1,298 @@
+{
+  "team": {
+    "name": "Örebro SK",
+    "slug": "orebro-sk",
+    "shortName": "Örebro",
+    "gender": "M",
+    "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+    },
+    "category": {
+      "id": 9,
+      "country": {
+        "alpha2": "SE",
+        "alpha3": "SWE",
+        "name": "Sweden",
+        "slug": "sweden"
+      },
+      "name": "Sweden",
+      "slug": "sweden",
+      "sport": {
+        "name": "Football",
+        "slug": "football",
+        "id": 1
+      },
+      "flag": "sweden",
+      "alpha2": "SE",
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "السويد"
+        },
+        "shortNameTranslation": {}
+      },
+      "transferPeriod": [
+        {
+          "activeFrom": "06-01 00:00",
+          "activeTo": "09-18 00:00"
+        },
+        {
+          "activeFrom": "12-30 00:00",
+          "activeTo": "02-16 00:00"
+        }
+      ]
+    },
+    "tournament": {
+      "name": "Allsvenskan",
+      "slug": "allsvenskan",
+      "category": {
+        "id": 9,
+        "country": {
+          "alpha2": "SE",
+          "alpha3": "SWE",
+          "name": "Sweden",
+          "slug": "sweden"
+        },
+        "name": "Sweden",
+        "slug": "sweden",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "flag": "sweden",
+        "alpha2": "SE",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "السويد"
+          },
+          "shortNameTranslation": {}
+        },
+        "transferPeriod": [
+          {
+            "activeFrom": "06-01 00:00",
+            "activeTo": "09-18 00:00"
+          },
+          {
+            "activeFrom": "12-30 00:00",
+            "activeTo": "02-16 00:00"
+          }
+        ]
+      },
+      "uniqueTournament": {
+        "name": "Allsvenskan",
+        "slug": "allsvenskan",
+        "primaryColorHex": "#d38509",
+        "secondaryColorHex": "#212759",
+        "category": {
+          "id": 9,
+          "country": {
+            "alpha2": "SE",
+            "alpha3": "SWE",
+            "name": "Sweden",
+            "slug": "sweden"
+          },
+          "name": "Sweden",
+          "slug": "sweden",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "sweden",
+          "alpha2": "SE",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "السويد"
+            },
+            "shortNameTranslation": {}
+          },
+          "transferPeriod": [
+            {
+              "activeFrom": "06-01 00:00",
+              "activeTo": "09-18 00:00"
+            },
+            {
+              "activeFrom": "12-30 00:00",
+              "activeTo": "02-16 00:00"
+            }
+          ]
+        },
+        "userCount": 28377,
+        "id": 40,
+        "country": {},
+        "hasPerformanceGraphFeature": true,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري السويدي الممتاز",
+            "hi": "ऑलस्वेन्स्कन",
+            "bn": "অলসভেনস্কান"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "priority": 191,
+      "isLive": false,
+      "id": 24,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "الدوري السويدي الممتاز",
+          "hi": "ऑलस्वेन्स्कन",
+          "bn": "অলসভেনস্কান"
+        },
+        "shortNameTranslation": {}
+      }
+    },
+    "primaryUniqueTournament": {
+      "name": "Superettan",
+      "slug": "superettan",
+      "primaryColorHex": "#00692f",
+      "secondaryColorHex": "#00a84b",
+      "category": {
+        "id": 9,
+        "country": {
+          "alpha2": "SE",
+          "alpha3": "SWE",
+          "name": "Sweden",
+          "slug": "sweden"
+        },
+        "name": "Sweden",
+        "slug": "sweden",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "flag": "sweden",
+        "alpha2": "SE",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "السويد"
+          },
+          "shortNameTranslation": {}
+        },
+        "transferPeriod": [
+          {
+            "activeFrom": "06-01 00:00",
+            "activeTo": "09-18 00:00"
+          },
+          {
+            "activeFrom": "12-30 00:00",
+            "activeTo": "02-16 00:00"
+          }
+        ]
+      },
+      "userCount": 6147,
+      "id": 46,
+      "country": {},
+      "hasPerformanceGraphFeature": true,
+      "displayInverseHomeAwayTeams": false,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "الدوري السويدي الدرجة الثانية",
+          "hi": "सुपरेत्तन",
+          "bn": "সুপারেটান"
+        },
+        "shortNameTranslation": {}
+      }
+    },
+    "userCount": 7064,
+    "manager": {
+      "id": 812055,
+      "country": {
+        "alpha2": "SE",
+        "alpha3": "SWE",
+        "name": "Sweden",
+        "slug": "sweden"
+      },
+      "name": "Bernhard Nilsson",
+      "slug": "nilsson-bernhard",
+      "shortName": "B. Nilsson",
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "نيلسون، برنهارد"
+        },
+        "shortNameTranslation": {
+          "ar": "ب. نيلسون"
+        }
+      }
+    },
+    "venue": {
+      "city": {
+        "name": "Orebro"
+      },
+      "venueCoordinates": {
+        "latitude": 59.266283,
+        "longitude": 15.223386
+      },
+      "hidden": true,
+      "slug": "behrn-arena",
+      "name": "Behrn Arena",
+      "capacity": 12645,
+      "id": 866,
+      "country": {
+        "alpha2": "SE",
+        "alpha3": "SWE",
+        "name": "Sweden",
+        "slug": "sweden"
+      },
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "بيهرن أرينا",
+          "hi": "बेहर्न एरिना",
+          "bn": "বেহর্ন এরিনা"
+        },
+        "shortNameTranslation": {}
+      },
+      "stadium": {
+        "name": "Behrn Arena",
+        "capacity": 12645
+      }
+    },
+    "nameCode": "ÖSK",
+    "disabled": false,
+    "national": false,
+    "type": 0,
+    "id": 1768,
+    "country": {
+      "alpha2": "SE",
+      "alpha3": "SWE",
+      "name": "Sweden",
+      "slug": "sweden"
+    },
+    "fullName": "Örebro SK",
+    "teamColors": {
+      "primary": "#000000",
+      "secondary": "#000000",
+      "text": "#000000"
+    },
+    "foundationDateTimestamp": -1930608000,
+    "fieldTranslations": {
+      "nameTranslation": {
+        "ar": "اوريبرو إس كيه",
+        "ru": "ФК Эребру"
+      },
+      "shortNameTranslation": {}
+    },
+    "timeActive": []
+  },
+  "pregameForm": {
+    "position": 15,
+    "value": "15",
+    "form": [
+      "D",
+      "L",
+      "W",
+      "W",
+      "D"
+    ]
+  },
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T20:39:21.186420",
+    "endpoint_type": "team_details",
+    "file_path": "raw\\teams\\team_1768_1768_1768.json",
+    "scraper_version": "pipeline_adapted_v1"
+  }
+}

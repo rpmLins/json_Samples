@@ -1,0 +1,80 @@
+{
+  "uniqueTournaments": [
+    {
+      "name": "Superettan",
+      "slug": "superettan",
+      "primaryColorHex": "#00692f",
+      "secondaryColorHex": "#00a84b",
+      "category": {
+        "id": 9,
+        "name": "Sweden",
+        "slug": "sweden",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "flag": "sweden",
+        "alpha2": "SE",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "السويد"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "userCount": 6147,
+      "id": 46,
+      "displayInverseHomeAwayTeams": false,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "الدوري السويدي الدرجة الثانية",
+          "hi": "सुपरेत्तन",
+          "bn": "সুপারেটান"
+        },
+        "shortNameTranslation": {}
+      }
+    },
+    {
+      "name": "Svenska Cupen",
+      "slug": "svenska-cupen",
+      "primaryColorHex": "#005293",
+      "secondaryColorHex": "#c69e00",
+      "category": {
+        "id": 9,
+        "name": "Sweden",
+        "slug": "sweden",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "flag": "sweden",
+        "alpha2": "SE",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "السويد"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "userCount": 3191,
+      "id": 80,
+      "displayInverseHomeAwayTeams": false,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "كأس السويد",
+          "hi": "स्वेंस्का कपेन",
+          "bn": "সুইডিশ কাপ"
+        },
+        "shortNameTranslation": {}
+      }
+    }
+  ],
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T20:39:21.206382",
+    "endpoint_type": "team_details",
+    "file_path": "raw\\teams\\team_1768_1768_unique-tournaments.json",
+    "scraper_version": "pipeline_adapted_v1"
+  }
+}

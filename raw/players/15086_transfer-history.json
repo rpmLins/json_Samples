@@ -1,0 +1,642 @@
+{
+  "transferHistory": [
+    {
+      "player": {
+        "name": "Ruben Jenssen",
+        "slug": "ruben-jenssen",
+        "shortName": "R. Jenssen",
+        "position": "M",
+        "jerseyNumber": "11",
+        "userCount": 37,
+        "id": 15086,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "روبن ينسن",
+            "hi": "रुबेन जेन्सेन",
+            "bn": "রুবেন জেনসেন"
+          },
+          "shortNameTranslation": {
+            "ar": "ر. ينسن",
+            "hi": "आर. जेन्सेन",
+            "bn": "আর. জেনসেন"
+          }
+        }
+      },
+      "transferFrom": {
+        "id": 1159,
+        "name": "SK Brann",
+        "slug": "sk-brann",
+        "shortName": "Brann",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 52174,
+        "nameCode": "BRA",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ff0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اس كيه بران",
+            "ru": "ФК Бранн",
+            "hi": "एसके ब्रैन"
+          },
+          "shortNameTranslation": {
+            "ar": "بران",
+            "hi": "ब्रान",
+            "bn": "ব্রান"
+          }
+        }
+      },
+      "transferTo": {
+        "id": 660,
+        "name": "Tromsø IL",
+        "slug": "tromso-il",
+        "shortName": "Tromsø",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 17027,
+        "nameCode": "TIL",
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#ff0000",
+          "text": "#ff0000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ترومسو",
+            "ru": "ФК Тромсе"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "SK Brann",
+      "toTeamName": "Tromsø IL",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Unknown",
+      "id": 1133386,
+      "transferDateTimestamp": 1579305600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ruben Jenssen",
+        "slug": "ruben-jenssen",
+        "shortName": "R. Jenssen",
+        "position": "M",
+        "jerseyNumber": "11",
+        "userCount": 37,
+        "id": 15086,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "روبن ينسن",
+            "hi": "रुबेन जेन्सेन",
+            "bn": "রুবেন জেনসেন"
+          },
+          "shortNameTranslation": {
+            "ar": "ر. ينسن",
+            "hi": "आर. जेन्सेन",
+            "bn": "আর. জেনসেন"
+          }
+        }
+      },
+      "transferFrom": {
+        "id": 2951,
+        "name": "FC Groningen",
+        "slug": "fc-groningen",
+        "shortName": "Groningen",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 27485,
+        "nameCode": "GRO",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#009933",
+          "text": "#009933"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "إف سي جرونينجين",
+            "ru": "Гронинген",
+            "hi": "ऍफ़सी ग्रोनिंगेन"
+          },
+          "shortNameTranslation": {
+            "ar": "جرونينجن",
+            "hi": "ग्रोनिंगन",
+            "bn": "গ্রোনিংজেন"
+          }
+        }
+      },
+      "transferTo": {
+        "id": 1159,
+        "name": "SK Brann",
+        "slug": "sk-brann",
+        "shortName": "Brann",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 52174,
+        "nameCode": "BRA",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ff0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اس كيه بران",
+            "ru": "ФК Бранн",
+            "hi": "एसके ब्रैन"
+          },
+          "shortNameTranslation": {
+            "ar": "بران",
+            "hi": "ब्रान",
+            "bn": "ব্রান"
+          }
+        }
+      },
+      "fromTeamName": "FC Groningen",
+      "toTeamName": "SK Brann",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 582155,
+      "transferDateTimestamp": 1533945600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ruben Jenssen",
+        "slug": "ruben-jenssen",
+        "shortName": "R. Jenssen",
+        "position": "M",
+        "jerseyNumber": "11",
+        "userCount": 37,
+        "id": 15086,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "روبن ينسن",
+            "hi": "रुबेन जेन्सेन",
+            "bn": "রুবেন জেনসেন"
+          },
+          "shortNameTranslation": {
+            "ar": "ر. ينسن",
+            "hi": "आर. जेन्सेन",
+            "bn": "আর. জেনসেন"
+          }
+        }
+      },
+      "transferFrom": {
+        "id": 2675,
+        "name": "1. FC Kaiserslautern",
+        "slug": "1-fc-kaiserslautern",
+        "shortName": "Kaiserslautern",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 22244,
+        "nameCode": "FCK",
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ca0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كايزرسلاوتيرن",
+            "ru": "Кайзерслаутерн"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "id": 2951,
+        "name": "FC Groningen",
+        "slug": "fc-groningen",
+        "shortName": "Groningen",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 27485,
+        "nameCode": "GRO",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#009933",
+          "text": "#009933"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "إف سي جرونينجين",
+            "ru": "Гронинген",
+            "hi": "ऍफ़सी ग्रोनिंगेन"
+          },
+          "shortNameTranslation": {
+            "ar": "جرونينجن",
+            "hi": "ग्रोनिंगन",
+            "bn": "গ্রোনিংজেন"
+          }
+        }
+      },
+      "fromTeamName": "1. FC Kaiserslautern",
+      "toTeamName": "FC Groningen",
+      "type": 2,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 1133387,
+      "transferDateTimestamp": 1530316800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ruben Jenssen",
+        "slug": "ruben-jenssen",
+        "shortName": "R. Jenssen",
+        "position": "M",
+        "jerseyNumber": "11",
+        "userCount": 37,
+        "id": 15086,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "روبن ينسن",
+            "hi": "रुबेन जेन्सेन",
+            "bn": "রুবেন জেনসেন"
+          },
+          "shortNameTranslation": {
+            "ar": "ر. ينسن",
+            "hi": "आर. जेन्सेन",
+            "bn": "আর. জেনসেন"
+          }
+        }
+      },
+      "transferFrom": {
+        "id": 2951,
+        "name": "FC Groningen",
+        "slug": "fc-groningen",
+        "shortName": "Groningen",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 27485,
+        "nameCode": "GRO",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#009933",
+          "text": "#009933"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "إف سي جرونينجين",
+            "ru": "Гронинген",
+            "hi": "ऍफ़सी ग्रोनिंगेन"
+          },
+          "shortNameTranslation": {
+            "ar": "جرونينجن",
+            "hi": "ग्रोनिंगन",
+            "bn": "গ্রোনিংজেন"
+          }
+        }
+      },
+      "transferTo": {
+        "id": 2675,
+        "name": "1. FC Kaiserslautern",
+        "slug": "1-fc-kaiserslautern",
+        "shortName": "Kaiserslautern",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 22244,
+        "nameCode": "FCK",
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ca0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كايزرسلاوتيرن",
+            "ru": "Кайзерслаутерн"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "FC Groningen",
+      "toTeamName": "1. FC Kaiserslautern",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 862372,
+      "transferDateTimestamp": 1515024000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ruben Jenssen",
+        "slug": "ruben-jenssen",
+        "shortName": "R. Jenssen",
+        "position": "M",
+        "jerseyNumber": "11",
+        "userCount": 37,
+        "id": 15086,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "روبن ينسن",
+            "hi": "रुबेन जेन्सेन",
+            "bn": "রুবেন জেনসেন"
+          },
+          "shortNameTranslation": {
+            "ar": "ر. ينسن",
+            "hi": "आर. जेन्सेन",
+            "bn": "আর. জেনসেন"
+          }
+        }
+      },
+      "transferFrom": {
+        "id": 2675,
+        "name": "1. FC Kaiserslautern",
+        "slug": "1-fc-kaiserslautern",
+        "shortName": "Kaiserslautern",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 22244,
+        "nameCode": "FCK",
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ca0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كايزرسلاوتيرن",
+            "ru": "Кайзерслаутерн"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "id": 2951,
+        "name": "FC Groningen",
+        "slug": "fc-groningen",
+        "shortName": "Groningen",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 27485,
+        "nameCode": "GRO",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#009933",
+          "text": "#009933"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "إف سي جرونينجين",
+            "ru": "Гронинген",
+            "hi": "ऍफ़सी ग्रोनिंगेन"
+          },
+          "shortNameTranslation": {
+            "ar": "جرونينجن",
+            "hi": "ग्रोनिंगन",
+            "bn": "গ্রোনিংজেন"
+          }
+        }
+      },
+      "fromTeamName": "1. FC Kaiserslautern",
+      "toTeamName": "FC Groningen",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 1133388,
+      "transferDateTimestamp": 1467331200,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ruben Jenssen",
+        "slug": "ruben-jenssen",
+        "shortName": "R. Jenssen",
+        "position": "M",
+        "jerseyNumber": "11",
+        "userCount": 37,
+        "id": 15086,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "روبن ينسن",
+            "hi": "रुबेन जेन्सेन",
+            "bn": "রুবেন জেনসেন"
+          },
+          "shortNameTranslation": {
+            "ar": "ر. ينسن",
+            "hi": "आर. जेन्सेन",
+            "bn": "আর. জেনসেন"
+          }
+        }
+      },
+      "transferFrom": {
+        "id": 660,
+        "name": "Tromsø IL",
+        "slug": "tromso-il",
+        "shortName": "Tromsø",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 17027,
+        "nameCode": "TIL",
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#ff0000",
+          "text": "#ff0000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ترومسو",
+            "ru": "ФК Тромсе"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "id": 2675,
+        "name": "1. FC Kaiserslautern",
+        "slug": "1-fc-kaiserslautern",
+        "shortName": "Kaiserslautern",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 22244,
+        "nameCode": "FCK",
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ca0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كايزرسلاوتيرن",
+            "ru": "Кайзерслаутерн"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Tromsø IL",
+      "toTeamName": "1. FC Kaiserslautern",
+      "type": 3,
+      "transferFee": 400000,
+      "transferFeeDescription": "400k €",
+      "id": 862477,
+      "transferDateTimestamp": 1372636800,
+      "transferFeeRaw": {
+        "value": 400000,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ruben Jenssen",
+        "slug": "ruben-jenssen",
+        "shortName": "R. Jenssen",
+        "position": "M",
+        "jerseyNumber": "11",
+        "userCount": 37,
+        "id": 15086,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "روبن ينسن",
+            "hi": "रुबेन जेन्सेन",
+            "bn": "রুবেন জেনসেন"
+          },
+          "shortNameTranslation": {
+            "ar": "ر. ينسن",
+            "hi": "आर. जेन्सेन",
+            "bn": "আর. জেনসেন"
+          }
+        }
+      },
+      "transferTo": {
+        "id": 660,
+        "name": "Tromsø IL",
+        "slug": "tromso-il",
+        "shortName": "Tromsø",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 17027,
+        "nameCode": "TIL",
+        "national": false,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#ff0000",
+          "text": "#ff0000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ترومسو",
+            "ru": "ФК Тромсе"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Tromsø IL Youth",
+      "toTeamName": "Tromsø IL",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 1133389,
+      "transferDateTimestamp": 1167609600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    }
+  ]
+}

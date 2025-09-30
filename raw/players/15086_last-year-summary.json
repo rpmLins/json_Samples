@@ -1,0 +1,249 @@
+{
+  "summary": [
+    {
+      "type": "event",
+      "timestamp": 1729353600,
+      "value": "6.9",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1730052900,
+      "value": "6.8",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1730649600,
+      "value": "7",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1731254400,
+      "value": "7",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1732377600,
+      "value": "6.8",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1743346800,
+      "value": "7.1",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1743942600,
+      "value": "7.4",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1745152200,
+      "value": "7.9",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1745774100,
+      "value": "7.1",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1746370800,
+      "value": "7.3",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1746720000,
+      "value": "7.4",
+      "uniqueTournamentId": 29
+    },
+    {
+      "type": "event",
+      "timestamp": 1746975600,
+      "value": "6.8",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1747411200,
+      "value": "6.9",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1748185200,
+      "value": "7.2",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1748709900,
+      "value": "7.1",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1750604400,
+      "value": "7.2",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1751209200,
+      "value": "6.8",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1751745600,
+      "value": "7.7",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1752418800,
+      "value": "7.3",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1753023600,
+      "value": "6.7",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1753619400,
+      "value": "6.6",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1754143200,
+      "value": "7.2",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1754759700,
+      "value": "6.9",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1755433800,
+      "value": "7.2",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1756055700,
+      "value": "6.8",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1756652400,
+      "value": "7.3",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1757853000,
+      "value": "7",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1758466800,
+      "value": "7.8",
+      "uniqueTournamentId": 20
+    },
+    {
+      "type": "event",
+      "timestamp": 1759071600,
+      "value": "7.5",
+      "uniqueTournamentId": 20
+    }
+  ],
+  "uniqueTournamentsMap": {
+    "20": {
+      "name": "Eliteserien",
+      "slug": "eliteserien",
+      "primaryColorHex": "#002a64",
+      "category": {
+        "id": 5,
+        "name": "Norway",
+        "slug": "norway",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "flag": "norway",
+        "alpha2": "NO",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "النرويج"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "userCount": 30029,
+      "id": 20,
+      "displayInverseHomeAwayTeams": false,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "الدوري النرويجي الممتاز",
+          "hi": "एलीटसीरिएन",
+          "bn": "এলিট সিরিজ"
+        },
+        "shortNameTranslation": {}
+      }
+    },
+    "29": {
+      "name": "NM Cup",
+      "slug": "nm-cup",
+      "primaryColorHex": "#0b244c",
+      "secondaryColorHex": "#78bee4",
+      "category": {
+        "id": 5,
+        "name": "Norway",
+        "slug": "norway",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "flag": "norway",
+        "alpha2": "NO",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "النرويج"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "userCount": 3519,
+      "id": 29,
+      "displayInverseHomeAwayTeams": false,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "كأس النرويج",
+          "hi": "एनएम कप",
+          "bn": "এনএম কাপ"
+        },
+        "shortNameTranslation": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "player": {
+    "name": "Ruben Jenssen",
+    "slug": "ruben-jenssen",
+    "shortName": "R. Jenssen",
+    "team": {
+      "id": 660,
+      "country": {
+        "alpha2": "NO",
+        "alpha3": "NOR",
+        "name": "Norway",
+        "slug": "norway"
+      },
+      "name": "Tromsø IL",
+      "slug": "tromso-il",
+      "shortName": "Tromsø",
+      "gender": "M",
+      "sport": {
+        "name": "Football",
+        "slug": "football",
+        "id": 1
+      },
+      "tournament": {
+        "name": "Eliteserien",
+        "slug": "eliteserien",
+        "category": {
+          "id": 5,
+          "country": {
+            "alpha2": "NO",
+            "alpha3": "NOR",
+            "name": "Norway",
+            "slug": "norway"
+          },
+          "name": "Norway",
+          "slug": "norway",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "norway",
+          "alpha2": "NO",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "النرويج"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "uniqueTournament": {
+          "name": "Eliteserien",
+          "slug": "eliteserien",
+          "primaryColorHex": "#002a64",
+          "category": {
+            "id": 5,
+            "country": {
+              "alpha2": "NO",
+              "alpha3": "NOR",
+              "name": "Norway",
+              "slug": "norway"
+            },
+            "name": "Norway",
+            "slug": "norway",
+            "sport": {
+              "name": "Football",
+              "slug": "football",
+              "id": 1
+            },
+            "flag": "norway",
+            "alpha2": "NO",
+            "fieldTranslations": {
+              "nameTranslation": {
+                "ar": "النرويج"
+              },
+              "shortNameTranslation": {}
+            }
+          },
+          "userCount": 30029,
+          "id": 20,
+          "country": {},
+          "displayInverseHomeAwayTeams": false,
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "الدوري النرويجي الممتاز",
+              "hi": "एलीटसीरिएन",
+              "bn": "এলিট সিরিজ"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "priority": 221,
+        "isLive": false,
+        "id": 5,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري النرويجي الممتاز",
+            "hi": "एलीटसीरिएन",
+            "bn": "এলিটসিরিন"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "primaryUniqueTournament": {
+        "name": "Eliteserien",
+        "slug": "eliteserien",
+        "primaryColorHex": "#002a64",
+        "category": {
+          "id": 5,
+          "country": {
+            "alpha2": "NO",
+            "alpha3": "NOR",
+            "name": "Norway",
+            "slug": "norway"
+          },
+          "name": "Norway",
+          "slug": "norway",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "norway",
+          "alpha2": "NO",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "النرويج"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 30029,
+        "id": 20,
+        "country": {},
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري النرويجي الممتاز",
+            "hi": "एलीटसीरिएन",
+            "bn": "এলিট সিরিজ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "userCount": 17027,
+      "nameCode": "TIL",
+      "national": false,
+      "type": 0,
+      "teamColors": {
+        "primary": "#ffffff",
+        "secondary": "#ff0000",
+        "text": "#ff0000"
+      },
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "ترومسو",
+          "ru": "ФК Тромсе"
+        },
+        "shortNameTranslation": {}
+      }
+    },
+    "position": "M",
+    "positionsDetailed": [
+      "DM",
+      "MC"
+    ],
+    "jerseyNumber": "11",
+    "height": 173,
+    "dateOfBirth": "1988-05-04T00:00:00+00:00",
+    "preferredFoot": "Left",
+    "userCount": 37,
+    "gender": "M",
+    "id": 15086,
+    "country": {
+      "alpha2": "NO",
+      "alpha3": "NOR",
+      "name": "Norway",
+      "slug": "norway"
+    },
+    "shirtNumber": 11,
+    "dateOfBirthTimestamp": 578707200,
+    "contractUntilTimestamp": 1767139200,
+    "proposedMarketValue": 140000,
+    "proposedMarketValueRaw": {
+      "value": 140000,
+      "currency": "EUR"
+    },
+    "fieldTranslations": {
+      "nameTranslation": {
+        "ar": "روبن ينسن",
+        "hi": "रुबेन जेन्सेन",
+        "bn": "রুবেন জেনসেন"
+      },
+      "shortNameTranslation": {
+        "ar": "ر. ينسن",
+        "hi": "आर. जेन्सेन",
+        "bn": "আর. জেনসেন"
+      }
+    }
+  }
+}

@@ -1,0 +1,546 @@
+{
+  "uniqueTournamentSeasons": [
+    {
+      "uniqueTournament": {
+        "name": "Eliteserien",
+        "slug": "eliteserien",
+        "primaryColorHex": "#002a64",
+        "category": {
+          "id": 5,
+          "name": "Norway",
+          "slug": "norway",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "norway",
+          "alpha2": "NO",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "النرويج"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 30029,
+        "id": 20,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري النرويجي الممتاز",
+            "hi": "एलीटसीरिएन",
+            "bn": "এলিট সিরিজ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "Eliteserien 2025",
+          "year": "2025",
+          "editor": false,
+          "id": 70174
+        },
+        {
+          "name": "Eliteserien 2024",
+          "year": "2024",
+          "editor": false,
+          "id": 57322
+        },
+        {
+          "name": "Eliteserien 2023",
+          "year": "2023",
+          "editor": false,
+          "seasonCoverageInfo": {},
+          "id": 47806
+        },
+        {
+          "name": "Eliteserien 2022",
+          "year": "2022",
+          "editor": false,
+          "id": 40405
+        },
+        {
+          "name": "Eliteserien 2021",
+          "year": "2021",
+          "editor": false,
+          "id": 35403
+        },
+        {
+          "name": "Eliteserien 2019",
+          "year": "2019",
+          "editor": false,
+          "id": 19977
+        },
+        {
+          "name": "Eliteserien 2018",
+          "year": "2018",
+          "editor": false,
+          "id": 15752
+        },
+        {
+          "name": "Eliteserien 2013",
+          "year": "2013",
+          "editor": false,
+          "id": 5726
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "NM Cup",
+        "slug": "nm-cup",
+        "primaryColorHex": "#0b244c",
+        "secondaryColorHex": "#78bee4",
+        "category": {
+          "id": 5,
+          "name": "Norway",
+          "slug": "norway",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "norway",
+          "alpha2": "NO",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "النرويج"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 3519,
+        "id": 29,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كأس النرويج",
+            "hi": "एनएम कप",
+            "bn": "এনএম কাপ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "NM Cup 2026",
+          "year": "2026",
+          "editor": false,
+          "seasonCoverageInfo": {
+            "editorCoverageLevel": 5
+          },
+          "id": 80163
+        },
+        {
+          "name": "NM Cup 2025",
+          "year": "2025",
+          "editor": false,
+          "seasonCoverageInfo": {
+            "editorCoverageLevel": 5
+          },
+          "id": 73890
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "Norwegian 1st Division",
+        "slug": "1st-division",
+        "primaryColorHex": "#005cac",
+        "secondaryColorHex": "#2f9d74",
+        "category": {
+          "id": 5,
+          "name": "Norway",
+          "slug": "norway",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "norway",
+          "alpha2": "NO",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "النرويج"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 6585,
+        "id": 22,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "دوري النرويجي الدرجة الأولى",
+            "hi": "नॉर्वेजियन फर्स्ट डिवीज़न",
+            "bn": "নরওয়েজিয়ান 1st ডিভিশন"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "1st Division 2020",
+          "year": "2020",
+          "editor": false,
+          "id": 26800
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "World Cup Qual. UEFA",
+        "slug": "world-championship-qual-uefa",
+        "primaryColorHex": "#9a1133",
+        "secondaryColorHex": "#c11541",
+        "category": {
+          "id": 1465,
+          "name": "Europe",
+          "slug": "europe",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "europe",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "أوروبا",
+              "hi": "यूरोप",
+              "bn": "ইউরোপ"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 172263,
+        "id": 11,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "تصفيات كأس العالم للاتحاد الأوروبي لكرة القدم",
+            "hi": "वर्ल्ड चैंपियनशिप क्वालीफाइंग यूईएफए",
+            "bn": "ওয়ার্ল্ড চ্যাম্পিয়নশিপ কোয়াল. উয়েফা"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "World Cup 2018, Qualification, UEFA",
+          "year": "2018",
+          "editor": false,
+          "id": 10585
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "VriendenLoterij Eredivisie",
+        "slug": "eredivisie",
+        "primaryColorHex": "#292766",
+        "secondaryColorHex": "#7c79c3",
+        "category": {
+          "id": 35,
+          "name": "Netherlands",
+          "slug": "netherlands",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "netherlands",
+          "alpha2": "NL",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "هولندا"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 163988,
+        "id": 37,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري الهولندي الممتاز",
+            "hi": "इरेडीवीसी",
+            "bn": "এরেডিভিসি"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "Eredivisie 17/18",
+          "year": "17/18",
+          "editor": false,
+          "id": 13399
+        },
+        {
+          "name": "Eredivisie 16/17",
+          "year": "16/17",
+          "editor": false,
+          "id": 11777
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "2. Bundesliga",
+        "slug": "2-bundesliga",
+        "primaryColorHex": "#919292",
+        "secondaryColorHex": "#d20616",
+        "category": {
+          "id": 30,
+          "name": "Germany",
+          "slug": "germany",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "germany",
+          "alpha2": "DE",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "ألمانيا",
+              "hi": "जर्मनी",
+              "bn": "জার্মানি"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 55656,
+        "id": 44,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري الألماني الدرجة الثانية",
+            "hi": "2. बुंडेसलीगा",
+            "bn": "2. বুন্দেসলিগা"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "2nd Bundesliga 17/18",
+          "year": "17/18",
+          "editor": false,
+          "id": 13476
+        },
+        {
+          "name": "2nd Bundesliga 15/16",
+          "year": "15/16",
+          "editor": false,
+          "id": 10420
+        },
+        {
+          "name": "2nd Bundesliga 13/14",
+          "year": "13/14",
+          "editor": false,
+          "id": 6335
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "EURO, Qualification",
+        "slug": "european-championship-qualification",
+        "primaryColorHex": "#182026",
+        "secondaryColorHex": "#730000",
+        "category": {
+          "id": 1465,
+          "name": "Europe",
+          "slug": "europe",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "europe",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "أوروبا",
+              "hi": "यूरोप",
+              "bn": "ইউরোপ"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 161554,
+        "id": 27,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "بطولة أوروبا، تصفيات",
+            "hi": "यूरोपीयन चैंपियनशिप, क्वालिफिकेशन",
+            "bn": "ইউরোপীয় চ্যাম্পিয়নশিপ, কোয়ালিফিকেশন"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "European Ch.ship QF 2016",
+          "year": "2016",
+          "editor": false,
+          "id": 7802
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "DFB Pokal",
+        "slug": "dfb-pokal",
+        "primaryColorHex": "#ffcc00",
+        "secondaryColorHex": "#666666",
+        "category": {
+          "id": 30,
+          "name": "Germany",
+          "slug": "germany",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "germany",
+          "alpha2": "DE",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "ألمانيا",
+              "hi": "जर्मनी",
+              "bn": "জার্মানি"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 75985,
+        "id": 217,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كأس ألمانيا",
+            "hi": "डीएफबी पोकल",
+            "bn": "ডিএফবি পোকাল"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "DFB Pokal 14/15",
+          "year": "14/15",
+          "editor": false,
+          "id": 8128
+        },
+        {
+          "name": "DFB Pokal 13/14",
+          "year": "13/14",
+          "editor": false,
+          "id": 6293
+        }
+      ]
+    }
+  ],
+  "typesMap": {
+    "44": {
+      "10420": [
+        "overall"
+      ],
+      "6335": [
+        "overall"
+      ],
+      "13476": [
+        "overall",
+        "home",
+        "away"
+      ]
+    },
+    "20": {
+      "47806": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "40405": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "35403": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "19977": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "15752": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "70174": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "57322": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "5726": [
+        "overall"
+      ]
+    },
+    "37": {
+      "13399": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "11777": [
+        "overall",
+        "home",
+        "away"
+      ]
+    },
+    "11": {
+      "10585": [
+        "overall"
+      ]
+    },
+    "217": {
+      "8128": [
+        "overall"
+      ],
+      "6293": [
+        "overall"
+      ]
+    },
+    "22": {
+      "26800": [
+        "overall"
+      ]
+    },
+    "29": {
+      "80163": [
+        "overall"
+      ],
+      "73890": [
+        "overall"
+      ]
+    },
+    "27": {
+      "7802": [
+        "overall"
+      ]
+    }
+  }
+}

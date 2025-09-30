@@ -1,0 +1,3409 @@
+{
+  "transfersIn": [
+    {
+      "player": {
+        "name": "Blessing Asuman Dankwa",
+        "slug": "blessing-asuman-dankwa",
+        "shortName": "B. A. Dankwa",
+        "position": "F",
+        "jerseyNumber": "19",
+        "userCount": 82,
+        "id": 1807655
+      },
+      "transferFrom": {
+        "name": "Accra Lions FC",
+        "slug": "accra-lions-fc",
+        "shortName": "Accra Lions FC",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 2162,
+        "nameCode": "ACC",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 396191,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أكرا ليونز إف سي"
+          },
+          "shortNameTranslation": {
+            "ar": "أكرا ليونز إف سي"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Accra Lions FC",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Unknown",
+      "id": 2479004,
+      "transferDateTimestamp": 1756598400,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Joseph Baffo",
+        "slug": "joseph-baffo",
+        "shortName": "J. Baffo",
+        "position": "D",
+        "jerseyNumber": "3",
+        "userCount": 16,
+        "id": 99170
+      },
+      "transferFrom": {
+        "name": "No team",
+        "slug": "no-team",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 10,
+        "nameCode": "NTE",
+        "disabled": true,
+        "national": false,
+        "type": 0,
+        "id": 241802,
+        "teamColors": {
+          "primary": "#d0d0d0",
+          "secondary": "#000000",
+          "text": "#000000"
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "No team",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2463073,
+      "transferDateTimestamp": 1755993600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Hasan Dana",
+        "slug": "hasan-dana",
+        "shortName": "H. Dana",
+        "position": "F",
+        "jerseyNumber": "45",
+        "userCount": 14,
+        "id": 2049974
+      },
+      "transferFrom": {
+        "name": "Örebro SK U19",
+        "slug": "orebro-sk-u19",
+        "shortName": "Örebro SK",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 51,
+        "nameCode": "ORE",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 217025,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أوريبرو إس كي تحت 19"
+          },
+          "shortNameTranslation": {
+            "ar": "أوريبرو إس كي"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK U19",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2452035,
+      "transferDateTimestamp": 1754611200,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Simon Amin",
+        "firstName": "",
+        "lastName": "",
+        "slug": "simon-amin",
+        "shortName": "S. Amin",
+        "position": "M",
+        "jerseyNumber": "19",
+        "userCount": 186,
+        "id": 920009,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "سيمون أمين",
+            "hi": "साइमन अमीन",
+            "bn": "সাইমন আমিন"
+          },
+          "shortNameTranslation": {
+            "ar": "س. أمين",
+            "hi": "एस. अमीन",
+            "bn": "এস. আমিন"
+          }
+        }
+      },
+      "transferFrom": {
+        "name": "FK Radnički Niš",
+        "slug": "fk-radnicki-nis",
+        "shortName": "Radnički N.",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 5895,
+        "nameCode": "RNI",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 25737,
+        "teamColors": {
+          "primary": "#dc2326",
+          "secondary": "#222226",
+          "text": "#222226"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "إف كيه رادنيتشكي نيش",
+            "ru": "Радницки Нис"
+          },
+          "shortNameTranslation": {
+            "ar": "رادنيتشكي ن.",
+            "hi": "रेडनिस्की न.",
+            "bn": "রাদনিকি এন"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "FK Radnički Niš",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2437923,
+      "transferDateTimestamp": 1754611200,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ahmed Yasin",
+        "slug": "ahmed-yasin",
+        "shortName": "A. Yasin",
+        "position": "F",
+        "jerseyNumber": "99",
+        "userCount": 571,
+        "id": 147959,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "احمد ياسين",
+            "hi": "अहमद यासीन",
+            "bn": "আহমেদ ইয়াসিন"
+          },
+          "shortNameTranslation": {
+            "ar": "ا. ياسين",
+            "hi": "ए. यासीन",
+            "bn": "এ. ইয়াসিন"
+          }
+        }
+      },
+      "transferFrom": {
+        "name": "Zakho SC",
+        "slug": "zakho-fc",
+        "shortName": "Zakho FC",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7363,
+        "nameCode": "ZSC",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 188763,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "نادي زاخو"
+          },
+          "shortNameTranslation": {
+            "ar": "زاخو"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Zakho SC",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2416071,
+      "transferDateTimestamp": 1753056000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ludvig Richtnér",
+        "slug": "ludvig-richtner",
+        "shortName": "L. Richtner",
+        "position": "D",
+        "jerseyNumber": "14",
+        "userCount": 24,
+        "id": 1652255
+      },
+      "transferFrom": {
+        "name": "IF Elfsborg",
+        "slug": "if-elfsborg",
+        "shortName": "Elfsborg",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 45053,
+        "nameCode": "IFE",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1762,
+        "teamColors": {
+          "primary": "#ffff00",
+          "secondary": "#ffff00",
+          "text": "#ffff00"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اي اف الفسبورج",
+            "ru": "ФК Эльфсборг",
+            "hi": "आईएफ एल्फ्सबॉर्ग"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "IF Elfsborg",
+      "toTeamName": "Örebro SK",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2397951,
+      "transferDateTimestamp": 1752624000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Jakub Ojrzyński",
+        "firstName": "",
+        "lastName": "",
+        "slug": "jakub-ojrzynski",
+        "shortName": "J. Ojrzyński",
+        "position": "G",
+        "jerseyNumber": "75",
+        "userCount": 335,
+        "id": 996941,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "جاكوب اوجرزينسكى",
+            "hi": "जकूब ओज्रज़िन्स्की",
+            "bn": "জ্যাকুব ওজরজিনস্কি"
+          },
+          "shortNameTranslation": {
+            "ar": "ج. اوجرزينسكى",
+            "hi": "जे. ओज्रज़िन्स्की",
+            "bn": "জে. ওজরজিনস্কি"
+          }
+        }
+      },
+      "transferFrom": {
+        "name": "Liverpool U21",
+        "slug": "liverpool-u21",
+        "shortName": "Liverpool U21",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 9185,
+        "nameCode": "LU2",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 36556,
+        "teamColors": {
+          "primary": "#cc0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ليفربول تحت 21",
+            "ru": "Ливерпуль"
+          },
+          "shortNameTranslation": {
+            "ar": "ليفربول تحت 21"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Liverpool U21",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2391114,
+      "transferDateTimestamp": 1752278400,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Dino Salihović",
+        "slug": "salihovic-dino",
+        "shortName": "D. Salihović",
+        "position": "D",
+        "jerseyNumber": "12",
+        "userCount": 43,
+        "id": 1082752
+      },
+      "transferFrom": {
+        "name": "Valencia Mestalla U21",
+        "slug": "valencia-b",
+        "shortName": "Valencia B  U21",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 2801,
+        "nameCode": "VMU",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 24337,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "فالنسيا ميستايا تحت 21",
+            "ru": "КФ Валенсия Б"
+          },
+          "shortNameTranslation": {
+            "ar": "فالنسيا ب  تحت 21"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Valencia Mestalla U21",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2376060,
+      "transferDateTimestamp": 1751328000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "John Stenberg",
+        "slug": "john-stenberg",
+        "shortName": "J. Stenberg",
+        "position": "D",
+        "jerseyNumber": "32",
+        "userCount": 7,
+        "id": 1026434
+      },
+      "transferFrom": {
+        "name": "No team",
+        "slug": "no-team",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 10,
+        "nameCode": "NTE",
+        "disabled": true,
+        "national": false,
+        "type": 0,
+        "id": 241802,
+        "teamColors": {
+          "primary": "#d0d0d0",
+          "secondary": "#000000",
+          "text": "#000000"
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "No team",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2349616,
+      "transferDateTimestamp": 1749513600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Blessing Asuman Dankwa",
+        "slug": "blessing-asuman-dankwa",
+        "shortName": "B. A. Dankwa",
+        "position": "F",
+        "jerseyNumber": "19",
+        "userCount": 82,
+        "id": 1807655
+      },
+      "transferFrom": {
+        "name": "Accra Lions FC",
+        "slug": "accra-lions-fc",
+        "shortName": "Accra Lions FC",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 2162,
+        "nameCode": "ACC",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 396191,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أكرا ليونز إف سي"
+          },
+          "shortNameTranslation": {
+            "ar": "أكرا ليونز إف سي"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Accra Lions FC",
+      "toTeamName": "Örebro SK",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2278688,
+      "transferDateTimestamp": 1739750400,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Melvin Bajrovic",
+        "firstName": "",
+        "lastName": "",
+        "slug": "melvin-bajrovic",
+        "shortName": "M. Bajrovic",
+        "position": "M",
+        "jerseyNumber": "6",
+        "userCount": 19,
+        "id": 1005792
+      },
+      "transferFrom": {
+        "name": "Hammarby Talang FF",
+        "slug": "hammarby-talang-ff",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 3483,
+        "nameCode": "HTF",
+        "national": false,
+        "type": 0,
+        "id": 379203,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "هاماربي تالانغ إف إف",
+            "hi": "हम्मार्बी तलांग एफएफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Hammarby Talang FF",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2207129,
+      "transferDateTimestamp": 1738368000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Antonio Yakoub",
+        "firstName": "Antonio Yakoub",
+        "lastName": "",
+        "slug": "antonio-yakoub",
+        "shortName": "A. Yakoub",
+        "position": "M",
+        "jerseyNumber": "9",
+        "userCount": 196,
+        "id": 1197151
+      },
+      "transferFrom": {
+        "name": "Nordic United FC",
+        "slug": "united-ik-nordic",
+        "shortName": "Nordic United FC",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 2934,
+        "nameCode": "NUF",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 377598,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "United IK Nordic",
+            "ru": "United IK Nordic"
+          },
+          "shortNameTranslation": {
+            "ar": "نورديك يونايتد"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Nordic United FC",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2245509,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Lowe Astvald",
+        "slug": "lowe-astvald",
+        "shortName": "L. Astvald",
+        "position": "D",
+        "jerseyNumber": "15",
+        "userCount": 4,
+        "id": 2053263
+      },
+      "transferFrom": {
+        "name": "Örebro SK U19",
+        "slug": "orebro-sk-u19",
+        "shortName": "Örebro SK",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 51,
+        "nameCode": "ORE",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 217025,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أوريبرو إس كي تحت 19"
+          },
+          "shortNameTranslation": {
+            "ar": "أوريبرو إس كي"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK U19",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2280798,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Karl Linus Alperud",
+        "slug": "karl-linus-alperud",
+        "shortName": "K. L. Alperud",
+        "position": "M",
+        "jerseyNumber": "7",
+        "userCount": 41,
+        "id": 1979710
+      },
+      "transferFrom": {
+        "name": "Örebro SK U19",
+        "slug": "orebro-sk-u19",
+        "shortName": "Örebro SK",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 51,
+        "nameCode": "ORE",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 217025,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أوريبرو إس كي تحت 19"
+          },
+          "shortNameTranslation": {
+            "ar": "أوريبرو إس كي"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK U19",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2393486,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Hampus Söderstrom",
+        "slug": "soderstrom-karl-hampus",
+        "shortName": "H. Söderstrom",
+        "position": "D",
+        "jerseyNumber": "16",
+        "userCount": 11,
+        "id": 1484976
+      },
+      "transferFrom": {
+        "name": "Hammarby Talang FF",
+        "slug": "hammarby-talang-ff",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 3483,
+        "nameCode": "HTF",
+        "national": false,
+        "type": 0,
+        "id": 379203,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "هاماربي تالانغ إف إف",
+            "hi": "हम्मार्बी तलांग एफएफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Hammarby Talang FF",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Unknown",
+      "id": 2259266,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Aleksandar Azizovic",
+        "firstName": "",
+        "lastName": "",
+        "slug": "aleksandar-azizovic",
+        "shortName": "A. Azizovic",
+        "position": "M",
+        "jerseyNumber": "18",
+        "userCount": 15,
+        "id": 1185602
+      },
+      "transferFrom": {
+        "name": "AFC Eskilstuna",
+        "slug": "afc-eskilstuna",
+        "shortName": "Eskilstuna",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 2101,
+        "nameCode": "AFC",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 5954,
+        "teamColors": {
+          "primary": "#ff9900",
+          "secondary": "#ff9900",
+          "text": "#ff9900"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اسكيلستونا الاتحاد الآسيوي",
+            "ru": "АФК Эскильстуна"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "AFC Eskilstuna",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Unknown",
+      "id": 2259260,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Buster Runheim",
+        "firstName": "",
+        "lastName": "",
+        "slug": "runheim-buster",
+        "shortName": "B. Runheim",
+        "position": "G",
+        "jerseyNumber": "30",
+        "userCount": 4,
+        "id": 1210275
+      },
+      "transferFrom": {
+        "name": "Örebro SK U19",
+        "slug": "orebro-sk-u19",
+        "shortName": "Örebro SK",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 51,
+        "nameCode": "ORE",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 217025,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أوريبرو إس كي تحت 19"
+          },
+          "shortNameTranslation": {
+            "ar": "أوريبرو إس كي"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK U19",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2245542,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Kim Dickson",
+        "firstName": "Kim Dickson",
+        "lastName": "",
+        "slug": "kim-dickson",
+        "shortName": "K. Dickson",
+        "position": "F",
+        "jerseyNumber": "23",
+        "userCount": 2,
+        "id": 1483118
+      },
+      "transferFrom": {
+        "name": "Torslanda IK",
+        "slug": "torslanda-ik",
+        "shortName": "Torslanda",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 1824,
+        "nameCode": "TOR",
+        "national": false,
+        "type": 0,
+        "id": 1790,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "تورسلاندا إيك",
+            "ru": "Торсланда ИК",
+            "hi": "टॉर्सलैंड आईके"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Torslanda IK",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2216672,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Alai Ghasem",
+        "slug": "elai-ali-fadel",
+        "shortName": "A. Ghasem",
+        "position": "D",
+        "jerseyNumber": "2",
+        "userCount": 387,
+        "id": 1461498,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ايلي علي فاضل",
+            "hi": "इलाई अली फदेल",
+            "bn": "ইলাই আলী ফাদেল"
+          },
+          "shortNameTranslation": {
+            "ar": "ا. ع. فاضل",
+            "hi": "ई.ए. फदेल",
+            "bn": "ই. এ. ফাদেল"
+          }
+        }
+      },
+      "transferFrom": {
+        "name": "No team",
+        "slug": "no-team",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 10,
+        "nameCode": "NTE",
+        "disabled": true,
+        "national": false,
+        "type": 0,
+        "id": 241802,
+        "teamColors": {
+          "primary": "#d0d0d0",
+          "secondary": "#000000",
+          "text": "#000000"
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "No team",
+      "toTeamName": "Örebro SK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2199409,
+      "transferDateTimestamp": 1735689600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Charlie Swartling",
+        "slug": "charlie-swartling",
+        "shortName": "C. Swartling",
+        "position": "M",
+        "jerseyNumber": "20",
+        "userCount": 2,
+        "id": 1656142
+      },
+      "transferFrom": {
+        "name": "IFK Kumla FK",
+        "slug": "ifk-kumla-fk",
+        "shortName": "Kumla",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 946,
+        "nameCode": "KUM",
+        "national": false,
+        "type": 0,
+        "id": 22287,
+        "teamColors": {
+          "primary": "#003ac2",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "إف كيه كوملا إف كيه",
+            "ru": "ИФК Кумла ФК"
+          },
+          "shortNameTranslation": {
+            "ar": "كوملا"
+          }
+        }
+      },
+      "transferTo": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "IFK Kumla FK",
+      "toTeamName": "Örebro SK",
+      "type": 2,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2437973,
+      "transferDateTimestamp": 1732838400,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    }
+  ],
+  "transfersOut": [
+    {
+      "player": {
+        "name": "Blessing Asuman Dankwa",
+        "slug": "blessing-asuman-dankwa",
+        "shortName": "B. A. Dankwa",
+        "position": "F",
+        "jerseyNumber": "19",
+        "userCount": 82,
+        "id": 1807655
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Accra Lions FC",
+        "slug": "accra-lions-fc",
+        "shortName": "Accra Lions FC",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 2162,
+        "nameCode": "ACC",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 396191,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أكرا ليونز إف سي"
+          },
+          "shortNameTranslation": {
+            "ar": "أكرا ليونز إف سي"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Accra Lions FC",
+      "type": 2,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2479269,
+      "transferDateTimestamp": 1756512000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Lucas Shlimon",
+        "firstName": "",
+        "lastName": "",
+        "slug": "shlimon-lucas",
+        "shortName": "L. Shlimon",
+        "position": "M",
+        "jerseyNumber": "22",
+        "userCount": 420,
+        "id": 982600
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Assyriska FF",
+        "slug": "assyriska-ff",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 1871,
+        "nameCode": "ASS",
+        "national": false,
+        "type": 0,
+        "id": 1782,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أسيريسكا إف إف",
+            "ru": "Ассириска Фёренинген",
+            "hi": "असीरिसका एफएफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Assyriska FF",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2468878,
+      "transferDateTimestamp": 1756425600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Aleksandar Azizovic",
+        "firstName": "",
+        "lastName": "",
+        "slug": "aleksandar-azizovic",
+        "shortName": "A. Azizovic",
+        "position": "M",
+        "jerseyNumber": "18",
+        "userCount": 15,
+        "id": 1185602
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Vasalunds IF",
+        "slug": "vasalunds-if",
+        "shortName": "Vasalund",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 3346,
+        "nameCode": "VIF",
+        "national": false,
+        "type": 0,
+        "id": 5950,
+        "teamColors": {
+          "primary": "#ee2c2c",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "فاسالندز إيف",
+            "ru": "Васалундс ИФ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Vasalunds IF",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2418946,
+      "transferDateTimestamp": 1753920000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Oskar Käck",
+        "slug": "oskar-kack",
+        "shortName": "O. Käck",
+        "position": "D",
+        "jerseyNumber": "3",
+        "userCount": 3,
+        "id": 1175709
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Gefle IF",
+        "slug": "gefle-if",
+        "shortName": "Gefle",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 3320,
+        "nameCode": "GEF",
+        "national": false,
+        "type": 0,
+        "id": 1778,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "جيفل إيف",
+            "ru": "Гефле ИФ",
+            "hi": "गेफले इफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Gefle IF",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2418252,
+      "transferDateTimestamp": 1753833600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Charlie Swartling",
+        "slug": "charlie-swartling",
+        "shortName": "C. Swartling",
+        "position": "M",
+        "jerseyNumber": "20",
+        "userCount": 2,
+        "id": 1656142
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "BK Forward",
+        "slug": "bk-forward",
+        "shortName": "BK Forward",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 1005,
+        "nameCode": "FOR",
+        "national": false,
+        "type": 0,
+        "id": 1809,
+        "teamColors": {
+          "primary": "#ffff00",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "بي كيه إلى فوروارد",
+            "ru": "БК Форвард",
+            "hi": "बीके फोर्वर्ड"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "BK Forward",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Unknown",
+      "id": 2437972,
+      "transferDateTimestamp": 1753833600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Karl Linus Alperud",
+        "slug": "karl-linus-alperud",
+        "shortName": "K. L. Alperud",
+        "position": "M",
+        "jerseyNumber": "7",
+        "userCount": 41,
+        "id": 1979710
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Lillestrøm SK",
+        "slug": "lillestrom-sk",
+        "shortName": "Lillestrøm",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 22497,
+        "nameCode": "LSK",
+        "national": false,
+        "type": 0,
+        "id": 664,
+        "teamColors": {
+          "primary": "#ffff00",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ليلساروم",
+            "ru": "СК Лиллестрем"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Lillestrøm SK",
+      "type": 3,
+      "transferFee": 500000,
+      "transferFeeDescription": "500k €",
+      "id": 2393485,
+      "transferDateTimestamp": 1752710400,
+      "transferFeeRaw": {
+        "value": 500000,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Buster Runheim",
+        "firstName": "",
+        "lastName": "",
+        "slug": "runheim-buster",
+        "shortName": "B. Runheim",
+        "position": "G",
+        "jerseyNumber": "30",
+        "userCount": 4,
+        "id": 1210275
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "BK Forward",
+        "slug": "bk-forward",
+        "shortName": "BK Forward",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 1005,
+        "nameCode": "FOR",
+        "national": false,
+        "type": 0,
+        "id": 1809,
+        "teamColors": {
+          "primary": "#ffff00",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "بي كيه إلى فوروارد",
+            "ru": "БК Форвард",
+            "hi": "बीके फोर्वर्ड"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "BK Forward",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2392931,
+      "transferDateTimestamp": 1752451200,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Hamse Shagaxle",
+        "slug": "shagaxle-hamse",
+        "shortName": "H. Shagaxle",
+        "position": "M",
+        "jerseyNumber": "14",
+        "userCount": 13,
+        "id": 1509186
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Örebro Syrianska BK",
+        "slug": "orebro-syrianska-bk",
+        "shortName": "Örebro Syrianska",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 1345,
+        "nameCode": "OSY",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 22370,
+        "teamColors": {
+          "primary": "#d61d36",
+          "secondary": "#ffff00",
+          "text": "#ffff00"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أوريبرو سيريانسكا بي كيه",
+            "ru": "Эребро Сирианска БК"
+          },
+          "shortNameTranslation": {
+            "ar": "أوريبرو سيريانسكا"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Örebro Syrianska BK",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2392612,
+      "transferDateTimestamp": 1752451200,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Lowe Astvald",
+        "slug": "lowe-astvald",
+        "shortName": "L. Astvald",
+        "position": "D",
+        "jerseyNumber": "15",
+        "userCount": 4,
+        "id": 2053263
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "BK Forward",
+        "slug": "bk-forward",
+        "shortName": "BK Forward",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 1005,
+        "nameCode": "FOR",
+        "national": false,
+        "type": 0,
+        "id": 1809,
+        "teamColors": {
+          "primary": "#ffff00",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "بي كيه إلى فوروارد",
+            "ru": "БК Форвард",
+            "hi": "बीके फोर्वर्ड"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "BK Forward",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2305522,
+      "transferDateTimestamp": 1742860800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Theodor Hansemon",
+        "firstName": "Theodor Hansemon",
+        "lastName": "",
+        "slug": "hansemon-theodor",
+        "shortName": "T. Hansemon",
+        "position": "D",
+        "jerseyNumber": "12",
+        "userCount": 10,
+        "id": 1383464
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Gefle IF",
+        "slug": "gefle-if",
+        "shortName": "Gefle",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 3320,
+        "nameCode": "GEF",
+        "national": false,
+        "type": 0,
+        "id": 1778,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "جيفل إيف",
+            "ru": "Гефле ИФ",
+            "hi": "गेफले इफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Gefle IF",
+      "type": 1,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2300749,
+      "transferDateTimestamp": 1742860800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Valgeir Valgeirsson",
+        "firstName": "",
+        "lastName": "",
+        "slug": "valgeir-valgeirsson",
+        "shortName": "V. Valgeirsson",
+        "position": "D",
+        "jerseyNumber": "17",
+        "userCount": 35,
+        "id": 934255
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Breidablik Kópavogur",
+        "slug": "breidablik-kopavogur",
+        "shortName": "Breiðablik",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 26748,
+        "nameCode": "KOP",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1901,
+        "teamColors": {
+          "primary": "#00722c",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "بريدابليك كوبافوغور",
+            "ru": "Брейдаблик Коупавогюр"
+          },
+          "shortNameTranslation": {
+            "ar": "بريدابليك",
+            "hi": "ब्रेडाब्लिक",
+            "bn": "ব্রেডাবলিক"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Breidablik Kópavogur",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2270681,
+      "transferDateTimestamp": 1738800000,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Daniel Strindholm",
+        "slug": "daniel-strindholm",
+        "shortName": "D. Strindholm",
+        "position": "G",
+        "jerseyNumber": "1",
+        "userCount": 8,
+        "id": 1006138
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Arendal",
+        "slug": "arendal",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 3543,
+        "nameCode": "ARF",
+        "national": false,
+        "type": 0,
+        "id": 755,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#000066",
+          "text": "#000066"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أريندال",
+            "ru": "ФК Арендаль"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Arendal",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2260457,
+      "transferDateTimestamp": 1738195200,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Victor Backman",
+        "firstName": "",
+        "lastName": "",
+        "slug": "victor-backman",
+        "shortName": "V. Backman",
+        "position": "M",
+        "jerseyNumber": "14",
+        "userCount": 13,
+        "id": 918518
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Sandvikens IF",
+        "slug": "sandvikens-if",
+        "shortName": "Sandviken",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 4726,
+        "nameCode": "SAN",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1844,
+        "teamColors": {
+          "primary": "#ee2c2c",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ساندفيكينز إيف",
+            "ru": "Сандвикенc ИФ",
+            "hi": "सैंडविकेन्स आईएफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Sandvikens IF",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2215176,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Sebastian Crona",
+        "slug": "sebastian-crona",
+        "shortName": "S. Crona",
+        "position": "M",
+        "jerseyNumber": "22",
+        "userCount": 5,
+        "id": 831987
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Jönköpings Södra",
+        "slug": "jonkopings-sodra",
+        "shortName": "J-Södra",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 4062,
+        "nameCode": "JSÖD",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1841,
+        "teamColors": {
+          "primary": "#006633",
+          "secondary": "#006633",
+          "text": "#006633"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "يونشوبينغ سودرا",
+            "ru": "Йонкёпингс Сёдра"
+          },
+          "shortNameTranslation": {
+            "ar": "ج-سودرا"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Jönköpings Södra",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2242767,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Elias Barsoum",
+        "firstName": "",
+        "lastName": "",
+        "slug": "elias-barsoum",
+        "shortName": "E. Barsoum",
+        "position": "M",
+        "jerseyNumber": "20",
+        "userCount": 26,
+        "id": 1185595
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Degerfors IF",
+        "slug": "degerfors-if",
+        "shortName": "Degerfors",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 10183,
+        "nameCode": "DIF",
+        "national": false,
+        "type": 0,
+        "id": 1807,
+        "teamColors": {
+          "primary": "#cc0000",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ديجيرفورس اي اف",
+            "ru": "Дегерфорс ИФ",
+            "hi": "डीगरफोर्स आई एफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Degerfors IF",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2216263,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Bilal Fousseni",
+        "slug": "fousseni-bilal",
+        "shortName": "B. Fousseni",
+        "position": "F",
+        "userCount": 9,
+        "id": 1652697
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Örebro Syrianska BK",
+        "slug": "orebro-syrianska-bk",
+        "shortName": "Örebro Syrianska",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 1345,
+        "nameCode": "OSY",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 22370,
+        "teamColors": {
+          "primary": "#d61d36",
+          "secondary": "#ffff00",
+          "text": "#ffff00"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أوريبرو سيريانسكا بي كيه",
+            "ru": "Эребро Сирианска БК"
+          },
+          "shortNameTranslation": {
+            "ar": "أوريبرو سيريانسكا"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Örebro Syrianska BK",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2217004,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Malïk  Mokédé",
+        "firstName": "",
+        "lastName": "",
+        "slug": "malik-mokede",
+        "shortName": "M. Mokédé",
+        "position": "M",
+        "jerseyNumber": "10",
+        "userCount": 35,
+        "id": 1196521
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Gefle IF",
+        "slug": "gefle-if",
+        "shortName": "Gefle",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 3320,
+        "nameCode": "GEF",
+        "national": false,
+        "type": 0,
+        "id": 1778,
+        "teamColors": {
+          "primary": "#ffffff",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "جيفل إيف",
+            "ru": "Гефле ИФ",
+            "hi": "गेफले इफ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Gefle IF",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2227407,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Adam Bark",
+        "slug": "adam-bark",
+        "shortName": "A. Bark",
+        "position": "F",
+        "userCount": 5,
+        "id": 864222
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "IF Karlstad Fotboll",
+        "slug": "if-karlstad-fotboll",
+        "shortName": "Karlstad",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 2343,
+        "nameCode": "KAR",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 22237,
+        "teamColors": {
+          "primary": "#0000ff",
+          "secondary": "#ffffff",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "إف كيه كارلستاد فوتبول",
+            "ru": "Карлстад Бк"
+          },
+          "shortNameTranslation": {
+            "ar": "كارلستاد"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "IF Karlstad Fotboll",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2226314,
+      "transferDateTimestamp": 1738108800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Ahmed Yasin",
+        "slug": "ahmed-yasin",
+        "shortName": "A. Yasin",
+        "position": "F",
+        "jerseyNumber": "99",
+        "userCount": 571,
+        "id": 147959,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "احمد ياسين",
+            "hi": "अहमद यासीन",
+            "bn": "আহমেদ ইয়াসিন"
+          },
+          "shortNameTranslation": {
+            "ar": "ا. ياسين",
+            "hi": "ए. यासीन",
+            "bn": "এ. ইয়াসিন"
+          }
+        }
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Zakho SC",
+        "slug": "zakho-fc",
+        "shortName": "Zakho FC",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7363,
+        "nameCode": "ZSC",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 188763,
+        "teamColors": {
+          "primary": "#374df5",
+          "secondary": "#374df5",
+          "text": "#ffffff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "نادي زاخو"
+          },
+          "shortNameTranslation": {
+            "ar": "زاخو"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Zakho FC",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "Free",
+      "id": 2239493,
+      "transferDateTimestamp": 1736812800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Mohammed Saeid",
+        "slug": "mohammed-saeid",
+        "shortName": "M. Saeid",
+        "position": "M",
+        "userCount": 17,
+        "id": 228720
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Retired",
+      "type": 3,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2198500,
+      "transferDateTimestamp": 1735689600,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    },
+    {
+      "player": {
+        "name": "Niclas Bergmark",
+        "slug": "niclas-bergmark",
+        "shortName": "N. Bergmark",
+        "position": "D",
+        "userCount": 6,
+        "id": 962052
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "No team",
+      "type": 6,
+      "transferFeeDescription": "-",
+      "id": 2240241,
+      "transferDateTimestamp": 1735689600
+    },
+    {
+      "player": {
+        "name": "Peter Gwargis",
+        "slug": "peter-gwargis",
+        "shortName": "P. Gwargis",
+        "position": "M",
+        "jerseyNumber": "7",
+        "userCount": 873,
+        "id": 920019,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "بيتر جوارجيس",
+            "hi": "पीटर ग्वार्गिस",
+            "bn": "পিটার গারগিস"
+          },
+          "shortNameTranslation": {
+            "ar": "ب. جوارجيس",
+            "hi": "पी. ग्वार्गिस",
+            "bn": "পি. গারগিস"
+          }
+        }
+      },
+      "transferFrom": {
+        "name": "Örebro SK",
+        "slug": "orebro-sk",
+        "shortName": "Örebro",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 7064,
+        "nameCode": "ÖSK",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1768,
+        "teamColors": {
+          "primary": "#000000",
+          "secondary": "#000000",
+          "text": "#000000"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "اوريبرو إس كيه",
+            "ru": "ФК Эребру"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "transferTo": {
+        "name": "Malmö FF",
+        "slug": "malmo-ff",
+        "shortName": "Malmö",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 139640,
+        "nameCode": "MFF",
+        "disabled": false,
+        "national": false,
+        "type": 0,
+        "id": 1892,
+        "teamColors": {
+          "primary": "#0099ff",
+          "secondary": "#0099ff",
+          "text": "#0099ff"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "مالمو إف إف",
+            "ru": "Мальмё"
+          },
+          "shortNameTranslation": {
+            "ar": "مالمو",
+            "hi": "माल्मो",
+            "bn": "মালমো"
+          }
+        }
+      },
+      "fromTeamName": "Örebro SK",
+      "toTeamName": "Malmö FF",
+      "type": 2,
+      "transferFee": 0,
+      "transferFeeDescription": "-",
+      "id": 2015665,
+      "transferDateTimestamp": 1732924800,
+      "transferFeeRaw": {
+        "value": 0,
+        "currency": "EUR"
+      }
+    }
+  ],
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T20:39:21.211301",
+    "endpoint_type": "team_details",
+    "file_path": "raw\\teams\\team_1768_1768_transfers.json",
+    "scraper_version": "pipeline_adapted_v1"
+  }
+}

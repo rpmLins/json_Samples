@@ -1,0 +1,400 @@
+{
+  "event": {
+    "correctAiInsight": true,
+    "correctHalftimeAiInsight": true,
+    "tournament": {
+      "name": "World Cup Qual. UEFA J",
+      "slug": "world-championship-qual-uefa-j",
+      "category": {
+        "id": 1465,
+        "country": {},
+        "name": "Europe",
+        "slug": "europe",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "flag": "europe",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أوروبا",
+            "hi": "यूरोप",
+            "bn": "ইউরোপ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "uniqueTournament": {
+        "name": "World Cup Qual. UEFA",
+        "slug": "world-championship-qual-uefa",
+        "primaryColorHex": "#9a1133",
+        "secondaryColorHex": "#c11541",
+        "category": {
+          "id": 1465,
+          "country": {},
+          "name": "Europe",
+          "slug": "europe",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "europe",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "أوروبا",
+              "hi": "यूरोप",
+              "bn": "ইউরোপ"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 172346,
+        "id": 11,
+        "country": {},
+        "hasPerformanceGraphFeature": false,
+        "hasEventPlayerStatistics": true,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "تصفيات كأس العالم للاتحاد الأوروبي لكرة القدم",
+            "hi": "वर्ल्ड चैंपियनशिप क्वालीफाइंग यूईएफए",
+            "bn": "ওয়ার্ল্ড চ্যাম্পিয়নশিপ কোয়াল. উয়েফা"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "priority": 628,
+      "isGroup": true,
+      "groupName": "Group J",
+      "competitionType": 1,
+      "isLive": false,
+      "id": 90252,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "تصفيات بطولة العالم - UEFA، المجموعة J",
+          "hi": "वर्ल्ड चैंपियनशिप क्वालीफिकेशन यूईएफए जे",
+          "bn": "ওয়ার্ল্ড চ্যাম্পিয়নশিপ কোয়াল. উয়েফা জে"
+        },
+        "shortNameTranslation": {}
+      }
+    },
+    "season": {
+      "name": "World Cup Qualification, UEFA 2026",
+      "year": "2026",
+      "editor": false,
+      "id": 69427
+    },
+    "roundInfo": {
+      "round": 5
+    },
+    "customId": "cUbsxVb",
+    "status": {
+      "code": 100,
+      "description": "Ended",
+      "type": "finished"
+    },
+    "winnerCode": 2,
+    "venue": {
+      "city": {
+        "name": "Astana"
+      },
+      "venueCoordinates": {
+        "latitude": 51.108143,
+        "longitude": 71.402728
+      },
+      "hidden": true,
+      "slug": "astana-arena",
+      "name": "Astana Arena",
+      "capacity": 30000,
+      "id": 1383,
+      "country": {
+        "alpha2": "KZ",
+        "alpha3": "KAZ",
+        "name": "Kazakhstan",
+        "slug": "kazakhstan"
+      },
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "أستانا أرينا",
+          "hi": "अस्ताना एरिना",
+          "bn": "আস্তানা এরিনা"
+        },
+        "shortNameTranslation": {}
+      },
+      "stadium": {
+        "name": "Astana Arena",
+        "capacity": 30000
+      }
+    },
+    "referee": {
+      "name": "Alejandro Hernandez",
+      "slug": "alejandro-hernandez",
+      "yellowCards": 1836,
+      "redCards": 40,
+      "yellowRedCards": 50,
+      "games": 340,
+      "sport": {
+        "id": 1,
+        "slug": "football",
+        "name": "Football"
+      },
+      "id": 86571,
+      "country": {
+        "alpha2": "ES",
+        "alpha3": "ESP",
+        "name": "Spain",
+        "slug": "spain"
+      },
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "أليخاندرو هيرنانديز",
+          "hi": "एलेजांद्रो हर्नांडेज़",
+          "bn": "আলেজান্দ্রো হার্নান্দেজ"
+        },
+        "shortNameTranslation": {}
+      }
+    },
+    "homeTeam": {
+      "name": "Kazakhstan",
+      "slug": "kazakhstan",
+      "shortName": "Kazakhstan",
+      "gender": "M",
+      "sport": {
+        "name": "Football",
+        "slug": "football",
+        "id": 1
+      },
+      "userCount": 31638,
+      "manager": {
+        "id": 791107,
+        "country": {
+          "alpha2": "KZ",
+          "alpha3": "KAZ",
+          "name": "Kazakhstan",
+          "slug": "kazakhstan"
+        },
+        "name": "Ali Aliyev",
+        "slug": "ali-aliyev",
+        "shortName": "A. Aliyev"
+      },
+      "venue": {
+        "city": {
+          "name": "Astana"
+        },
+        "venueCoordinates": {
+          "latitude": 51.108143,
+          "longitude": 71.402728
+        },
+        "hidden": true,
+        "slug": "astana-arena",
+        "name": "Astana Arena",
+        "capacity": 30000,
+        "id": 1383,
+        "country": {
+          "alpha2": "KZ",
+          "alpha3": "KAZ",
+          "name": "Kazakhstan",
+          "slug": "kazakhstan"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "أستانا أرينا",
+            "hi": "अस्ताना एरिना",
+            "bn": "আস্তানা এরিনা"
+          },
+          "shortNameTranslation": {}
+        },
+        "stadium": {
+          "name": "Astana Arena",
+          "capacity": 30000
+        }
+      },
+      "nameCode": "KAZ",
+      "ranking": 118,
+      "class": 1,
+      "disabled": false,
+      "national": true,
+      "type": 0,
+      "id": 4772,
+      "country": {
+        "alpha2": "KZ",
+        "alpha3": "KAZ",
+        "name": "Kazakhstan",
+        "slug": "kazakhstan"
+      },
+      "fullName": "Kazakhstan",
+      "subTeams": [],
+      "teamColors": {
+        "primary": "#fec50c",
+        "secondary": "#4578d7",
+        "text": "#4578d7"
+      },
+      "foundationDateTimestamp": 691459200,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "كازاخستان",
+          "ru": "Казахстан",
+          "hi": "कज़ाकिस्तान",
+          "bn": "কাজাখস্তান"
+        },
+        "shortNameTranslation": {}
+      },
+      "timeActive": []
+    },
+    "awayTeam": {
+      "name": "Wales",
+      "slug": "wales",
+      "shortName": "Wales",
+      "gender": "M",
+      "sport": {
+        "name": "Football",
+        "slug": "football",
+        "id": 1
+      },
+      "userCount": 71546,
+      "manager": {
+        "id": 803996,
+        "country": {
+          "alpha2": "WA",
+          "alpha3": "WAL",
+          "name": "Wales",
+          "slug": "wales"
+        },
+        "name": "Craig Bellamy",
+        "slug": "craig-bellamy",
+        "shortName": "C. Bellamy",
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كرايغ بيلامي"
+          },
+          "shortNameTranslation": {
+            "ar": "ك. بيلامي"
+          }
+        }
+      },
+      "venue": {
+        "city": {
+          "name": "Cardiff"
+        },
+        "venueCoordinates": {
+          "latitude": 51.472821,
+          "longitude": -3.202963
+        },
+        "hidden": false,
+        "slug": "cardiff-city-stadium",
+        "name": "Cardiff City Stadium",
+        "capacity": 33280,
+        "id": 1514,
+        "country": {
+          "alpha2": "WA",
+          "alpha3": "WAL",
+          "name": "Wales",
+          "slug": "wales"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "ملعب كارديف سيتي",
+            "hi": "कार्डिफ़ सिटी स्टेडियम",
+            "bn": "কার্ডিফ সিটি স্টেডিয়াম"
+          },
+          "shortNameTranslation": {}
+        },
+        "stadium": {
+          "name": "Cardiff City Stadium",
+          "capacity": 33280
+        }
+      },
+      "nameCode": "WAL",
+      "ranking": 30,
+      "class": 1,
+      "disabled": false,
+      "national": true,
+      "type": 0,
+      "id": 4702,
+      "country": {
+        "alpha2": "WA",
+        "alpha3": "WAL",
+        "name": "Wales",
+        "slug": "wales"
+      },
+      "fullName": "Wales",
+      "subTeams": [],
+      "teamColors": {
+        "primary": "#ff0000",
+        "secondary": "#00813c",
+        "text": "#00813c"
+      },
+      "foundationDateTimestamp": -2969136000,
+      "fieldTranslations": {
+        "nameTranslation": {
+          "ar": "ويلز",
+          "ru": "Уэльс",
+          "hi": "वेल्स",
+          "bn": "ওয়েলস"
+        },
+        "shortNameTranslation": {}
+      },
+      "timeActive": []
+    },
+    "homeScore": {
+      "current": 0,
+      "display": 0,
+      "period1": 0,
+      "period2": 0,
+      "normaltime": 0
+    },
+    "awayScore": {
+      "current": 1,
+      "display": 1,
+      "period1": 1,
+      "period2": 0,
+      "normaltime": 1
+    },
+    "time": {
+      "injuryTime1": 1,
+      "injuryTime2": 4,
+      "currentPeriodStartTimestamp": 1756998178
+    },
+    "changes": {
+      "changes": [
+        "status.code",
+        "status.description",
+        "status.type"
+      ],
+      "changeTimestamp": 1757001214
+    },
+    "hasGlobalHighlights": false,
+    "hasEventPlayerStatistics": true,
+    "hasEventPlayerHeatMap": true,
+    "detailId": 1,
+    "crowdsourcingDataDisplayEnabled": false,
+    "id": 13233453,
+    "defaultPeriodCount": 2,
+    "defaultPeriodLength": 45,
+    "defaultOvertimeLength": 15,
+    "varInProgress": {
+      "homeTeam": false,
+      "awayTeam": false
+    },
+    "slug": "kazakhstan-wales",
+    "currentPeriodStartTimestamp": 1756998178,
+    "startTimestamp": 1756994400,
+    "finalResultOnly": false,
+    "feedLocked": true,
+    "fanRatingEvent": false,
+    "seasonStatisticsType": "overall",
+    "showTotoPromo": true,
+    "isEditor": false
+  },
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T22:06:08.795589",
+    "endpoint_type": "match",
+    "file_path": "raw\\matches\\13233453_13233453.json",
+    "scraper_version": "ultimate_browser_automation_v1",
+    "method": "browser_automation_body_text",
+    "data_size_bytes": 6562,
+    "session_id": 1759194368
+  }
+}

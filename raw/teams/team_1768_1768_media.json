@@ -1,0 +1,120 @@
+{
+  "media": [
+    {
+      "title": "Örebro - Varberg",
+      "subtitle": "89' Missed Penalty Laorent Shabani",
+      "url": "https://x.com/sportshbomaxse/status/1970923049076642286",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6816819,
+      "createdAtTimestamp": 1758739827,
+      "sourceUrl": "https://x.com/sportshbomaxse/status/1970923049076642286"
+    },
+    {
+      "title": "Örebro 1 - 1 Varberg",
+      "subtitle": "58' Jesper Jonasson Westermark",
+      "url": "https://x.com/sportshbomaxse/status/1970915451463967156",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6816797,
+      "createdAtTimestamp": 1758738440,
+      "sourceUrl": "https://x.com/sportshbomaxse/status/1970915451463967156"
+    },
+    {
+      "title": "Örebro 1 - 0 Varberg",
+      "subtitle": "12' Ahmed Yasin",
+      "url": "https://x.com/sportshbomaxse/status/1970899571459944959",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6816751,
+      "createdAtTimestamp": 1758734510,
+      "sourceUrl": "https://x.com/sportshbomaxse/status/1970899571459944959"
+    },
+    {
+      "title": "Brage 4 - 4 Örebro",
+      "subtitle": "89' Filip Trpčevski",
+      "url": "https://x.com/i/status/1969413583520903555",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6799545,
+      "createdAtTimestamp": 1758380773,
+      "sourceUrl": "https://x.com/i/status/1969413583520903555"
+    },
+    {
+      "title": "Brage 4 - 5 Örebro",
+      "subtitle": "90'+5 Hasan Dana",
+      "url": "https://x.com/i/status/1969415149673906272",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6799544,
+      "createdAtTimestamp": 1758380759,
+      "sourceUrl": "https://x.com/i/status/1969415149673906272"
+    },
+    {
+      "title": "Brage 2 - 4 Örebro",
+      "subtitle": "69' Antonio Yakoub",
+      "url": "https://x.com/i/status/1969410058590081270",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6799532,
+      "createdAtTimestamp": 1758379179,
+      "sourceUrl": "https://x.com/i/status/1969410058590081270"
+    },
+    {
+      "title": "Brage 0 - 3 Örebro",
+      "subtitle": "30' Jacob Stensson",
+      "url": "https://x.com/i/status/1969395172808052878",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6799497,
+      "createdAtTimestamp": 1758376930,
+      "sourceUrl": "https://x.com/i/status/1969395172808052878"
+    },
+    {
+      "title": "Brage 0 - 2 Örebro",
+      "subtitle": "28' Blessing Asuman Dankwa",
+      "url": "https://x.com/i/status/1969394140556210670",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6799496,
+      "createdAtTimestamp": 1758376923,
+      "sourceUrl": "https://x.com/i/status/1969394140556210670"
+    },
+    {
+      "title": "Brage 0 - 1 Örebro",
+      "subtitle": "24' Blessing Asuman Dankwa",
+      "url": "https://x.com/i/status/1969393322734100979",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6799495,
+      "createdAtTimestamp": 1758376918,
+      "sourceUrl": "https://x.com/i/status/1969393322734100979"
+    },
+    {
+      "title": "Örebro 2 - 0 Östersund",
+      "subtitle": "60' Karl Holmberg",
+      "url": "https://x.com/sportshbomaxse/status/1966871210060304502",
+      "mediaType": 1,
+      "doFollow": false,
+      "keyHighlight": false,
+      "id": 6781051,
+      "createdAtTimestamp": 1757776706,
+      "sourceUrl": "https://x.com/sportshbomaxse/status/1966871210060304502"
+    }
+  ],
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T20:39:21.215308",
+    "endpoint_type": "team_details",
+    "file_path": "raw\\teams\\team_1768_1768_media.json",
+    "scraper_version": "pipeline_adapted_v1"
+  }
+}

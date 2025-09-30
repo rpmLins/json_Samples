@@ -1,0 +1,51 @@
+{
+  "markets": [
+    {
+      "structureType": 1,
+      "marketId": 1,
+      "marketName": "Full time",
+      "isLive": false,
+      "fid": 178036711,
+      "suspended": false,
+      "id": 2128258195,
+      "marketGroup": "1X2",
+      "marketPeriod": "Full-time",
+      "choices": [
+        {
+          "initialFractionalValue": "11/2",
+          "fractionalValue": "11/2",
+          "sourceId": 1196854274,
+          "name": "1",
+          "winning": false,
+          "change": 0
+        },
+        {
+          "initialFractionalValue": "14/5",
+          "fractionalValue": "14/5",
+          "sourceId": 1196854279,
+          "name": "X",
+          "winning": false,
+          "change": 0
+        },
+        {
+          "initialFractionalValue": "8/15",
+          "fractionalValue": "8/15",
+          "sourceId": 1196854280,
+          "name": "2",
+          "winning": true,
+          "change": 0
+        }
+      ]
+    }
+  ],
+  "eventId": 13233453,
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T22:06:27.674929",
+    "endpoint_type": "odds",
+    "file_path": "raw\\odds\\13233453_all.json",
+    "scraper_version": "ultimate_browser_automation_v1",
+    "method": "browser_automation_body_text",
+    "data_size_bytes": 627,
+    "session_id": 1759194387
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "statistics": [
+    {
+      "team": {
+        "id": 4475,
+        "name": "Norway",
+        "slug": "norway",
+        "shortName": "Norway",
+        "gender": "M",
+        "sport": {
+          "name": "Football",
+          "slug": "football",
+          "id": 1
+        },
+        "userCount": 124158,
+        "nameCode": "NOR",
+        "ranking": 31,
+        "disabled": false,
+        "national": true,
+        "type": 0,
+        "teamColors": {
+          "primary": "#ef2b2d",
+          "secondary": "#001f5b",
+          "text": "#001f5b"
+        },
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "النرويج",
+            "ru": "Норвегия",
+            "hi": "नॉर्वे",
+            "bn": "নরওয়ে"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "appearances": 39,
+      "goals": 0,
+      "debutTimestamp": 1275091200
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "uniqueTournamentSeasons": [
+    {
+      "uniqueTournament": {
+        "name": "Superettan",
+        "slug": "superettan",
+        "primaryColorHex": "#00692f",
+        "secondaryColorHex": "#00a84b",
+        "category": {
+          "id": 9,
+          "name": "Sweden",
+          "slug": "sweden",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "sweden",
+          "alpha2": "SE",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "السويد"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 6147,
+        "id": 46,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري السويدي الدرجة الثانية",
+            "hi": "सुपरेत्तन",
+            "bn": "সুপারেটান"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "Superettan 2025",
+          "year": "2025",
+          "editor": false,
+          "id": 70171
+        },
+        {
+          "name": "Superettan 2024",
+          "year": "2024",
+          "editor": false,
+          "id": 57444
+        },
+        {
+          "name": "Superettan 2023",
+          "year": "2023",
+          "editor": false,
+          "id": 47762
+        },
+        {
+          "name": "Superettan 2022",
+          "year": "2022",
+          "editor": false,
+          "id": 40408
+        },
+        {
+          "name": "Superettan 2013",
+          "year": "2013",
+          "editor": false,
+          "id": 5774
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "Svenska Cupen",
+        "slug": "svenska-cupen",
+        "primaryColorHex": "#005293",
+        "secondaryColorHex": "#c69e00",
+        "category": {
+          "id": 9,
+          "name": "Sweden",
+          "slug": "sweden",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "sweden",
+          "alpha2": "SE",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "السويد"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 3191,
+        "id": 80,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "كأس السويد",
+            "hi": "स्वेंस्का कपेन",
+            "bn": "সুইডিশ কাপ"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "Svenska Cup 24/25",
+          "year": "24/25",
+          "editor": false,
+          "id": 60631
+        },
+        {
+          "name": "Svenska Cup 23/24",
+          "year": "23/24",
+          "editor": false,
+          "id": 51878
+        }
+      ]
+    },
+    {
+      "uniqueTournament": {
+        "name": "Allsvenskan",
+        "slug": "allsvenskan",
+        "primaryColorHex": "#d38509",
+        "secondaryColorHex": "#212759",
+        "category": {
+          "id": 9,
+          "name": "Sweden",
+          "slug": "sweden",
+          "sport": {
+            "name": "Football",
+            "slug": "football",
+            "id": 1
+          },
+          "flag": "sweden",
+          "alpha2": "SE",
+          "fieldTranslations": {
+            "nameTranslation": {
+              "ar": "السويد"
+            },
+            "shortNameTranslation": {}
+          }
+        },
+        "userCount": 28377,
+        "id": 40,
+        "displayInverseHomeAwayTeams": false,
+        "fieldTranslations": {
+          "nameTranslation": {
+            "ar": "الدوري السويدي الممتاز",
+            "hi": "ऑलस्वेन्स्कन",
+            "bn": "অলসভেনস্কান"
+          },
+          "shortNameTranslation": {}
+        }
+      },
+      "seasons": [
+        {
+          "name": "Allsvenskan 2021",
+          "year": "2021",
+          "editor": false,
+          "id": 35306
+        },
+        {
+          "name": "Allsvenskan 2020",
+          "year": "2020",
+          "editor": false,
+          "id": 26784
+        },
+        {
+          "name": "Allsvenskan 2019",
+          "year": "2019",
+          "editor": false,
+          "id": 19949
+        },
+        {
+          "name": "Allsvenskan 2018",
+          "year": "2018",
+          "editor": false,
+          "id": 15731
+        },
+        {
+          "name": "Allsvenskan 2017",
+          "year": "2017",
+          "editor": false,
+          "id": 12836
+        },
+        {
+          "name": "Allsvenskan 2016",
+          "year": "2016",
+          "editor": false,
+          "id": 11126
+        },
+        {
+          "name": "Allsvenskan 2015",
+          "year": "2015",
+          "editor": false,
+          "id": 9769
+        },
+        {
+          "name": "Allsvenskan 2014",
+          "year": "2014",
+          "editor": false,
+          "id": 7598
+        }
+      ]
+    }
+  ],
+  "typesMap": {
+    "40": {
+      "7598": [
+        "overall"
+      ],
+      "9769": [
+        "overall"
+      ],
+      "11126": [
+        "overall"
+      ],
+      "12836": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "15731": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "19949": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "26784": [
+        "overall",
+        "home",
+        "away"
+      ],
+      "35306": [
+        "overall",
+        "home",
+        "away"
+      ]
+    },
+    "46": {
+      "5774": [
+        "overall"
+      ],
+      "40408": [
+        "overall"
+      ],
+      "47762": [
+        "overall"
+      ],
+      "57444": [
+        "overall"
+      ],
+      "70171": [
+        "overall"
+      ]
+    },
+    "80": {
+      "51878": [
+        "overall"
+      ],
+      "60631": [
+        "overall"
+      ]
+    }
+  },
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T20:39:21.210522",
+    "endpoint_type": "team_details",
+    "file_path": "raw\\teams\\team_1768_1768_seasons.json",
+    "scraper_version": "pipeline_adapted_v1"
+  }
+}

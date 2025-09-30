@@ -1,0 +1,31 @@
+{
+  "homeManager": {
+    "id": 791107,
+    "name": "Ali Aliyev",
+    "slug": "ali-aliyev",
+    "shortName": "A. Aliyev"
+  },
+  "awayManager": {
+    "id": 803996,
+    "name": "Craig Bellamy",
+    "slug": "craig-bellamy",
+    "shortName": "C. Bellamy",
+    "fieldTranslations": {
+      "nameTranslation": {
+        "ar": "كرايغ بيلامي"
+      },
+      "shortNameTranslation": {
+        "ar": "ك. بيلامي"
+      }
+    }
+  },
+  "_scraper_metadata": {
+    "scraped_at": "2025-09-29T22:06:21.593288",
+    "endpoint_type": "match",
+    "file_path": "raw\\matches\\13233453_managers.json",
+    "scraper_version": "ultimate_browser_automation_v1",
+    "method": "browser_automation_body_text",
+    "data_size_bytes": 320,
+    "session_id": 1759194381
+  }
+}
